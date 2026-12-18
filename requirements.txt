@@ -1,0 +1,10 @@
+geopandas
+matplotlib
+numpy
+pandas
+planetary-computer
+pystac-client
+rasterio
+rasterstats
+rioxarray
+shapely
