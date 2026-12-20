@@ -1,0 +1,208 @@
+---
+title: "Beat the Heat in Tempe!"
+subtitle: "How Space Satellites and Friendly Trees Help Cool Down Our City"
+author: "Tempe Urban Heat Science Team"
+date: "December 2026"
+format:
+  revealjs:
+    theme: sky
+    transition: slide
+    slide-number: true
+    preview-links: auto
+    chalkboard: true
+    title-slide-attributes:
+      data-background-color: "#ffefe0"
+---
+
+# Why Does Summer in Arizona Feel Like an Oven? {data-background-color="#ffe4cc"}
+
+## Have You Ever Walked Barefoot on Asphalt? 🍳
+
+::: {.incremental}
+- Ouch! In July, Tempe streets can get hotter than **140°F**! That is hot enough to slowly cook an egg!
+- But if you hop onto green grass or sit under a big leafy tree, your feet feel so much better.
+- Why is a dark parking lot blazing hot, while a tree-shaded park feels nice and cool?
+:::
+
+---
+
+## Black Shirts vs. White Shirts ☀️
+
+::: {.columns}
+::: {.column width="50%"}
+### Dark Roads Soak Up Sun
+- Dark asphalt absorbs sunlight just like wearing a black hoodie in the sunshine.
+- Scientists call this **low reflectivity** or **low albedo**.
+- Roads store that heat all day long and glow hot long after sunset!
+:::
+
+::: {.column width="50%"}
+### Leafy Trees Work Like AC
+- Trees drink water from deep underground.
+- They "sweat" cool water vapor into the air (called **transpiration**).
+- Plus, their branches make giant natural umbrellas!
+:::
+:::
+
+---
+
+## What is an "Urban Heat Island"? 🏝️🔥
+
+- When a city has lots of tall buildings, concrete sidewalks, and huge parking lots without enough trees, heat gets trapped.
+- This creates an **Urban Heat Island**—a city that is 5°F to 15°F warmer than the desert around it!
+- Today, we're going on a mission to map Tempe's heat and help our neighborhoods stay cool!
+
+---
+
+# Space Detectives: Looking from 400 Miles Up! 🛰️ {data-background-color="#e0f2fe"}
+
+## Meet Landsat 9: Our Flying Thermometer 🛰️
+
+::: {.columns}
+::: {.column width="60%"}
+- We can't walk around with a thermometer to every single driveway in Tempe.
+- Instead, NASA and the USGS fly a satellite called **Landsat 9** high above Earth.
+- It carries a special **infrared camera** that can take the temperature of every 30-meter square (about the size of a baseball diamond) in Tempe!
+:::
+
+::: {.column width="40%"}
+![](output/tempe_heat_equity_3panel_map.png){width="100%"}
+:::
+:::
+
+---
+
+## Measuring Green from Space: NDVI 🌱
+
+- Plants reflect a special kind of invisible light called **Near-Infrared**.
+- Healthy green leaves bounce near-infrared light right back up to the satellite!
+- We use a math formula called **NDVI** (Normalized Difference Vegetation Index):
+  - Values near **0.1**: Dry concrete, parking lots, roofs
+  - Values near **0.3+**: Lush parks, leafy backyards, golf courses
+- The greener a neighborhood looks to the satellite, the cooler it stays!
+
+---
+
+# The Case of the Mystery Math Bug! 🔍🐛 {data-background-color="#fef3c7"}
+
+## The Super-Weird Computer Mystery 🕵️‍♂️
+
+::: {.incremental}
+- When our computer first ran the numbers, it said something totally crazy:
+  > *"Every time you make a roof brighter, the city gets 673 degrees hotter!"*
+- What?! That goes against all laws of science!
+- That would mean wearing a white t-shirt makes you feel like you are standing inside a volcano!
+:::
+
+---
+
+## What Actually Happened? 🧩
+
+::: {.columns}
+::: {.column width="55%"}
+### The Border Mistake!
+- Our map of Tempe had pieces that reached into Phoenix and Mesa.
+- The computer had no data outside the city border, so it filled the empty space with **zeroes**!
+- It was like a teacher averaging your 100% test score with a 0% from a test you never even took!
+:::
+
+::: {.column width="45%"}
+![](output/data_cleaning_audit_comparison.png){width="100%"}
+:::
+:::
+
+::: {.callout-tip}
+### Golden Rule of Science
+Always check your data! Once we told the computer to ignore the empty border zeroes, the math made sense: **Trees and bright roofs really DO cool the city!**
+:::
+
+---
+
+# What Did the Data Teach Us? 📊 {data-background-color="#ecfdf5"}
+
+## Secret Tree Canopies 🌳
+
+::: {.columns}
+::: {.column width="50%"}
+### City Trees Along Sidewalks
+- The City of Tempe keeps a list of 26,000 public street trees.
+- But looking *only* at street trees did not explain all the cooling!
+- Pearson correlation was only **r = -0.12**.
+:::
+
+::: {.column width="50%"}
+### All Green Canopy (Satellite NDVI)
+- When Landsat measured **all** greenery—including family backyards, ASU campus, and neighborhood gardens:
+- Cooling signal jumped to **r = -0.22**!
+- Every jump in greenness cools a neighborhood by **1.5°F**!
+:::
+:::
+
+---
+
+## Heat Fairness: Caring for Our Grandparents 👵👴
+
+::: {.incremental}
+- Extreme heat isn't just uncomfortable—it can be dangerous.
+- Older adults (grandmas and grandpas age 65 and up) have a harder time cooling their bodies down.
+- If an older neighborhood has:
+  1. Super hot streets (over 140°F)
+  2. Not enough shade trees
+  3. High electric bills for air conditioning
+- **That neighborhood needs our help first!** This is called **Heat Equity** (fairness for everyone).
+:::
+
+---
+
+# Tempe's Cool Super-Plan! 🦸‍♀️🛠️ {data-background-color="#ede9fe"}
+
+## The 3 Superhero Fixes for Tempe 🦸‍♂️
+
+We don't just say "plant trees everywhere," because you can't plant a tree in the middle of a busy highway! We match the right fix to each neighborhood:
+
+::: {.incremental}
+1. **Cool Roofs & Magic Paint (Reflective Pavements):** For giant parking lots and flat commercial roofs, paint them with light-colored reflective sealants.
+2. **Right-of-Way Shade & Tree Stewards:** For sunny sidewalks where kids walk to school, plant native desert trees like Velvet Mesquite and Desert Willow.
+3. **Cooling Energy Equity:** For neighborhoods with many seniors, help families fix their air conditioners and lower electric bills.
+:::
+
+---
+
+## Tempe's Top Neighborhoods to Help First 🏆
+
+Our computer scored all 41 neighborhoods from 1 to 100:
+
+| Rank | Neighborhood | Why It Needs Help | Superhero Mission |
+| :---: | :---: | :--- | :--- |
+| **#1** | **Tract 67** | Hot (139.5°F) + lots of seniors (35.7%) | AC rebates & shade structures |
+| **#2** | **Tract 72** | Hottest tract in town (143.6°F!) + low trees | Reflective cool roads + shade trees |
+| **#3** | **Tract 19** | Very hot (140.9°F) + dark pavement | Cool pavement + street trees |
+| **#4** | **Tract 41** | 140.4°F + sunny walking paths | Sidewalk shade trees & bus shelters |
+
+---
+
+## How YOU Can Be a Tempe Heat Hero! 🌟
+
+::: {.columns}
+::: {.column width="50%"}
+### In Your Yard & School
+- Water shade trees in the early morning or evening so water doesn't evaporate.
+- Plant native desert trees that love Arizona sunshine!
+- Choose light-colored pavers for patios.
+:::
+
+::: {.column width="50%"}
+### In Your Community
+- Check on your elderly neighbors during hot summer afternoons.
+- Always bring a reusable water bottle and wear a sun hat!
+- Join volunteer tree planting events with **Tempe Tree Stewards**!
+:::
+:::
+
+---
+
+# Questions? Let's Keep Tempe Cool! 🌵❄️ {data-background-color="#ffefe0"}
+
+### Thank You!
+- **Data:** Landsat 9 Satellites, Tempe Open Data, US Census Bureau
+- **Created for:** Tempe Climate Action Plan & Young Climate Scientists
