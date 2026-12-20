@@ -103,6 +103,8 @@ The complete ranked dataset is available for direct import into GIS software or 
 - **[`output/tempe_priority_tracts.csv`](output/tempe_priority_tracts.csv):** Ranked tabular file with priority scores, ranks, physical attributes, demographic metrics, and actionable policy rationales.
 - **[`output/tempe_priority_tracts.geojson`](output/tempe_priority_tracts.geojson):** Geospatial layer ready for ArcGIS Online, QGIS, or the City of Tempe GIS portal.
 - **[`heat_equity_intervention_mapper.ipynb`](heat_equity_intervention_mapper.ipynb):** Comprehensive, fully-executed report notebook containing all statistical analyses, before/after regressions, and high-resolution maps.
+- **[`slides_tempe_heat_kids.qmd`](slides_tempe_heat_kids.qmd):** Engaging Quarto reveal.js presentation geared towards a 5th-grade level, using friendly analogies (black shirts vs. white shirts, flying thermometers, tree superpowers, caring for grandparents).
+- **[`slides_tempe_heat_technical.qmd`](slides_tempe_heat_technical.qmd):** Professional technical Quarto reveal.js presentation for municipal leaders, GIS analysts, and data scientists, detailing the 0-nodata audit, Landsat formulas, MCDA weighting, and policy tool alignment.
 
 ---
 
@@ -111,6 +113,8 @@ The complete ranked dataset is available for direct import into GIS software or 
 ```
 data4good2026_2p/
 ├── heat_equity_intervention_mapper.ipynb  # Flagship report notebook with pre-rendered results
+├── slides_tempe_heat_kids.qmd             # Quarto slideshow (5th grade audience)
+├── slides_tempe_heat_technical.qmd        # Quarto slideshow (Technical / Municipal audience)
 ├── build_dataset.py                       # Master dataset extraction & zonal stats pipeline
 ├── requirements.txt                       # Project dependencies
 ├── README.md                              # Portfolio narrative & documentation
@@ -173,6 +177,19 @@ python3 -m src.generate_visualizations
 
 # Open the flagship notebook
 jupyter notebook heat_equity_intervention_mapper.ipynb
+```
+
+### 5. Render or Preview Quarto Slideshows
+```bash
+# Preview the 5th-grade deck in your browser
+quarto preview slides_tempe_heat_kids.qmd
+
+# Preview the technical deck in your browser
+quarto preview slides_tempe_heat_technical.qmd
+
+# Or render both to self-contained HTML
+quarto render slides_tempe_heat_kids.qmd
+quarto render slides_tempe_heat_technical.qmd
 ```
 
 ---
