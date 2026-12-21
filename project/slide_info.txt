@@ -1,0 +1,55 @@
+Participants:
+-Filsan Musa
+-Joseph 'Joop' Stark
+-Quynh Nguyen
+-Vaishnavi Anish Kanse
+
+Goals:
+Primary:
+-4.23 Urban Cooling
+-- notes:
+Urban areas often experience higher temperatures due to extensive pavement and concrete, dark rooftops, and reduced green spaces. This increase in heat exposure can be a concern for public health, critical infrastructure, and long-term economic growth. To ensure sustainable growth and development in the City of Tempe, we are committed to taking local action to invest in strategies to promote urban cooling.
+In many cities, the Urban Heat Island effect poses a serious public health and environmental risk. Urban areas often experience higher temperatures due to extensive pavement and concrete, dark rooftops, and reduced green spaces. This increase in heat exposure can lead to health concerns, especially for vulnerable populations such as the elderly and those with pre-existing health conditions. It also strains local infrastructure, increasing energy demand for cooling and water resources, and affecting the resilience of the entire community.  
+Urban cooling initiatives directly address this by introducing cooling solutions such as increased tree canopy, reflective materials, green roofs, and water harvesting features. Measuring our progress on urban cooling helps our city assess the effectiveness of these initiatives in reducing temperatures and mitigating the urban heat island effect. Tracking this measure also provides critical insights into the distribution of cooling solutions across neighborhoods, supporting equitable outcomes for all residents. 
+To establish City of Tempe’s Heat Vulnerability Index, team members partnered with NASA and ASU to identify environmental and social factors influencing the impact of heat in Tempe. 
+The following environmental factors are used to calculate the Heat Exposure component of the Heat Vulnerability Index:  
+    Daytime Temperature 
+    Tree and Shade Canopy Coverage  
+    Albedo: A measurement of how much solar radiation hits a surface and is reflected without being absorbed by that surface 
+    Impervious Surfaces: Surfaces with materials that are non-porous that prevents water from soaking into the ground
+The following factors are used to calculate the Social Vulnerability component of the Heat Vulnerability Index: 
+    Age: percent total population over 65  
+    Poverty: percent population whose income in the past 12 months is below poverty level 
+    Ethnicity: percent population non-white 
+By understanding our progress, we can make data-driven decisions that improve quality of life, reduce energy use, enhance the resilience of our community, and continue to be destination businesses want to locate to. Investing in urban cooling not only provides relief in the short term but also strengthens our community’s capacity to adapt to climate change over the long term. 
+
+Secondary:
+- 4.11 Tree and Shade Canopy
+- 4.16 Groundwater Supply
+- 4.22 Water Conservation Efficiency
+- 4.19 Municipal Carbon Neutrality
+- 4.18 Community Carbon Neutrality
+- 4.21 Park Eco-System Health
+- 3.30 Age-Friendly Community
+- 5.18 Household Economic Stability
+
+Tertiary:
+- 1.33 Alley Quality Index
+- 1.02 Cardiac Arrest Survival Rate
+- 1.13 Safe Drinking Water
+- 1.19 Housing Quality Standards
+- 3.16 Community Services Facilities and Open Spaces
+- 3.29 Transit System Satisfaction
+- 3.34 Community Health and Well-Being
+- 5.17 Total Cost of Risk
+- 5.02 New Jobs Created 
+- 5.03 Capital Investment Created
+- 5.07 Employee Turnover
+
+
+
+Notes:
+
+I would like an emphasis on the fact that we picked this topic based on interest and availability of data. That as Data Scientist looking to make a difference we should have started with talking with the stakeholders (the people of Tempe). While this project is good we are missing 'buy-in' and that is the next step. 
+
+
