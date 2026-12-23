@@ -1,0 +1,121 @@
+.reveal {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #f1f5f9;
+}
+.reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.reveal .slides section.center {
+  text-align: center;
+}
+.card {
+  background: rgba(30, 41, 59, 0.75);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+}
+.card-accent-emerald {
+  background: rgba(6, 78, 59, 0.35);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+}
+.card-accent-amber {
+  background: rgba(120, 53, 15, 0.35);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+}
+.card-accent-indigo {
+  background: rgba(49, 46, 129, 0.35);
+  border: 1px solid rgba(129, 140, 248, 0.35);
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+}
+.card-accent-rose {
+  background: rgba(136, 19, 55, 0.35);
+  border: 1px solid rgba(251, 113, 133, 0.35);
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+}
+.card-title {
+  display: block;
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: #38bdf8;
+  margin-top: 0;
+  margin-bottom: 0.65rem;
+  letter-spacing: -0.01em;
+}
+.card-subtitle {
+  display: block;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: #94a3b8;
+  margin-top: -0.4rem;
+  margin-bottom: 0.65rem;
+}
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 9999px;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+.badge-primary { background: #0284c7; color: #ffffff; }
+.badge-secondary { background: #059669; color: #ffffff; }
+.badge-tertiary { background: #6366f1; color: #ffffff; }
+.badge-amber { background: #d97706; color: #ffffff; }
+.plant-img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid rgba(148, 163, 184, 0.25);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+  margin-bottom: 0.75rem;
+}
+.table-custom {
+  width: 100%;
+  font-size: 0.82rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.table-custom th {
+  background-color: #1e293b;
+  color: #38bdf8;
+  padding: 10px 14px;
+  text-align: left;
+  font-weight: 700;
+  border-bottom: 2px solid #334155;
+}
+.table-custom td {
+  padding: 8px 14px;
+  border-bottom: 1px solid rgba(51, 65, 85, 0.6);
+  color: #cbd5e1;
+}
+.table-custom tr:nth-child(even) td {
+  background-color: rgba(30, 41, 59, 0.35);
+}
+.metric-val {
+  font-family: monospace;
+  font-size: 1.1em;
+  font-weight: 700;
+  color: #38bdf8;
+}
+.section-subtitle {
+  font-size: 1.35rem;
+  color: #38bdf8;
+  font-weight: 500;
+  margin-top: 1.5rem;
+  display: block;
+}

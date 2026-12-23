@@ -18,3 +18,11 @@ Desert Museum Palos Verdes
 image: https://waterwisegardenplanner.org/plants/parkinsonia-x-desert-museum/
 notes: large airy tree that provides scattered shade that allows heat to leave at night
 
+Velvet Mesquite
+image: https://en.wikipedia.org/wiki/Neltuma_velutina#/media/File:Velvet_mesquite.jpg
+
+Desert Willow
+image: https://aznps.com/landscape_plants/desert-willow/
+
+Desert Ironwood tree
+image: https://ironwoodforest.org/about/the-monument/learn/desert-ironwood-tree/

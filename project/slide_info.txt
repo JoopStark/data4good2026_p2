@@ -52,4 +52,17 @@ Notes:
 
 I would like an emphasis on the fact that we picked this topic based on interest and availability of data. That as Data Scientist looking to make a difference we should have started with talking with the stakeholders (the people of Tempe). While this project is good we are missing 'buy-in' and that is the next step. 
 
+I want this slideshow that we are providing priorities and have a good understanding of the data and creating priorities. A lot of the great plant data is from "The University of Arizona's Ground cover from landscapes"
 
+I would like a slide show to use some of the knowledge from https://ramplcs.com Leadership in AI
+
+
+
+Plant references:
+Arizona Municipal Water Users Association (AMWUA). (2024). Landscape Plants for the Arizona Desert: A Detailed Guide on Low-Water-Use Plants. https://www.amwua.org/plants
+
+Middel, A., AlKhaled, S., Schneider, F. A., Hagen, B., & Coseo, P. (2021). 50 Grades of Shade. Bulletin of the American Meteorological Society, 102(9), E1805–E1820. https://doi.org/10.1175/bams-d-20-0193.1
+
+City of Phoenix. (2025). Shade Phoenix: An Action Plan for Trees and Built Shade. https://www.phoenix.gov/content/dam/phoenix/heatsite/documents/BP_ShadePhoenixPlan_Report_031025_EN.pdf
+
+Davison, E. (1999). Ground covers for Arizona landscapes (Publication AZ1110). University of Arizona Cooperative Extension.
