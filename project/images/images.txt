@@ -1,11 +1,20 @@
 Trailing Indigo Brush
-https://harlowgardens.com/plant-catalog/trailing-indigo-bush/
+image: https://harlowgardens.com/plant-catalog/trailing-indigo-bush/
 
 Centennial Desert Broom
-https://waterwisegardenplanner.org/plants/baccharis-centennial/
+image: https://waterwisegardenplanner.org/plants/baccharis-centennial/
+notes: If leaves are managed properly can remove heavy metals from soil.
+Haque N, Peralta-Videa JR, Jones GL, Gill TE, Gardea-Torresdey JL. Screening the phytoremediation potential of desert broom (Baccharis sarothroides Gray) growing on mine tailings in Arizona, USA. Environ Pollut. 2008 May;153(2):362-8. doi: 10.1016/j.envpol.2007.08.024. Epub 2007 Oct 25. PMID: 17964035; PMCID: PMC2426961.
 
 Australian Saltbrush
-https://www.calflora.org/entry/occdetail.html?seq_num=po8272
+image: https://www.calflora.org/entry/occdetail.html?seq_num=po8272
+notes: Absorbs heavy metals and increases microbiome diversity both fungal and bacterial. Which helps to manage excess nitrates, and amonia.
+Lucero ME, Unc A, Cooke P, Dowd S, Sun S. Endophyte microbiome diversity in micropropagated Atriplex canescens and Atriplex torreyi var griffithsii. PLoS One. 2011 Mar 17;6(3):e17693. doi: 10.1371/journal.pone.0017693. PMID: 21437280; PMCID: PMC3060086.
 
 Blackfoot Daisy
-https://www.wildflower.org/gallery/result.php?id_image=10974
+image: https://www.wildflower.org/gallery/result.php?id_image=10974
+
+Desert Museum Palos Verdes
+image: https://waterwisegardenplanner.org/plants/parkinsonia-x-desert-museum/
+notes: large airy tree that provides scattered shade that allows heat to leave at night
+
