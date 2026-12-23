@@ -27,27 +27,23 @@ format:
 
 ::: {.columns}
 ::: {.column width="58%"}
-[Bridging Data Science, Desert Botany, and Civic Policy]{.card-title}
+[Bridging Space Analytics, Desert Botany, and Civic Policy]{.card-title}
 
-- **The Core Problem:** Urban heat in Tempe regularly tops **140°F** on unshaded surfaces, intensifying health risks for vulnerable seniors, straining groundwater, and elevating power burdens.
-- **The Analytic Contribution:**
-  - Audited and corrected a severe **0-nodata spatial join artifact** that masked true thermodynamic behavior.
-  - Multi-sensor integration: Landsat 9 thermal/optical, ECOSTRESS diurnal validation, and Census ACS demography.
-  - Proved that total satellite canopy (**NDVI**) outperforms street tree counts alone by **83%** in predicting surface cooling.
-- **The Actionable Contribution:**
-  - Priority scoring for all **41 Tempe census tracts**.
-  - Site-matched desert botanical palette prioritizing microclimate cooling, **nocturnal heat release**, water efficiency, and **soil phytoremediation**.
-  - **The Missing Link:** Aligning data science with community **stakeholder buy-in** through the **RAMP AI Leadership** paradigm.
+- **Extreme Desert Hazard:** Summer surface heat in Tempe tops **140°F**, straining groundwater and endangering seniors.
+- **Data Quality Audit:** Caught and resolved a **0-nodata spatial join artifact** (reversing an invalid `+673.23` albedo slope to `-3.94`).
+- **Empirical Findings:** Total satellite canopy (**NDVI**) outperforms city street tree counts by **83%** in predicting cooling (`-14.85°F` slope).
+- **Botanical Interventions:** Native Sonoran species engineered for daytime shade, **nocturnal heat release**, and **heavy metal phytoremediation**.
+- **Community Buy-In:** Grounded in the **RAMP AI Leadership** framework—moving from vanity metrics to civic co-design.
 :::
 
 ::: {.column width="42%"}
-![](../output/tempe_heat_equity_3panel_map.png){width="100%" style="border-radius: 10px; border: 1px solid #334155; box-shadow: 0 10px 25px rgba(0,0,0,0.5);"}
+![](../output/tempe_heat_equity_3panel_map.png){.slide-img-contain}
 :::
 :::
 
 ## Section 1: Municipal Alignment & Council Priorities {.center data-background-color="#0b1e33"}
 
-<span class="section-subtitle">Aligning Data Analytics with City of Tempe Performance Measures and Climate Policy</span>
+[Operationalizing Tempe's Performance Measures and Heat Vulnerability Index]{.section-subtitle}
 
 ## Strategic Goals Matrix: City of Tempe Framework
 
@@ -56,22 +52,19 @@ format:
 <span class="badge badge-primary">Primary Mandate</span>
 [4.23 Urban Cooling]{.card-title}
 
-- **Core Focus:** Mitigate Urban Heat Island (UHI) effect.
+- **Core Mandate:** Mitigate the Urban Heat Island (UHI) effect.
 - **Equity Imperative:** Equitable distribution of cooling interventions.
-- **NASA / ASU Partnership:** Formulating Tempe's Heat Vulnerability Index (HVI) across environmental and social pillars.
-- **Economic Resilience:** Protecting infrastructure and livability.
+- **NASA / ASU Model:** Dual-pillar Heat Vulnerability Index (HVI).
+- **Resilience:** Protect power grid, water resources, and economic vitality.
 :::
 
 ::: {.column .card width="32%"}
 <span class="badge badge-secondary">Secondary Goals</span>
 [Environmental Resilience]{.card-title}
 
-- **4.11** Tree & Shade Canopy
-- **4.16** Groundwater Supply Protection
-- **4.22** Water Conservation Efficiency
-- **4.19** Municipal Carbon Neutrality
-- **4.18** Community Carbon Neutrality
-- **4.21** Park Eco-System Health
+- **4.11** Tree Canopy · **4.21** Park Health
+- **4.16** Groundwater · **4.22** Water Efficiency
+- **4.18 / 4.19** Community & Muni Carbon Neutrality
 - **3.30** Age-Friendly Community
 - **5.18** Household Economic Stability
 :::
@@ -80,50 +73,44 @@ format:
 <span class="badge badge-tertiary">Tertiary Goals</span>
 [Community Well-Being]{.card-title}
 
-- **1.33** Alley Quality Index
-- **1.02** Cardiac Arrest Survival Rate
-- **1.13** Safe Drinking Water
-- **1.19** Housing Quality Standards
-- **3.16** Community Facilities & Spaces
+- **1.33** Alley Quality · **1.19** Housing Standards
+- **1.02** Cardiac Survival · **3.34** Community Health
+- **1.13** Drinking Water · **3.16** Open Spaces
 - **3.29** Transit System Satisfaction
-- **3.34** Community Health & Well-Being
-- **5.17** Total Cost of Risk
+- **5.17** Risk Cost · **5.07** Employee Turnover
 - **5.02 / 5.03** Jobs & Capital Created
-- **5.07** Municipal Employee Turnover
 :::
 :::
 
 ## Goal 4.23 Deep-Dive: Heat Vulnerability Index (HVI)
 
-The City of Tempe, in partnership with **NASA** and **ASU**, structured urban cooling around two foundational components:
-
 ::: {.columns}
 ::: {.column .card-accent-amber width="48%"}
-[Environmental Exposure Factors]{.card-title style="color: #fbbf24;"}
+[Environmental Exposure Factors (NASA / ASU)]{.card-title style="color: #fbbf24;"}
 
-1. **Daytime Temperature:** Peak summer surface heating from satellite thermal radiometry.
-2. **Tree & Shade Canopy Coverage:** Protective vegetative cover and built shade corridors.
-3. **Broadband Surface Albedo:** Solar reflectance of urban roofs and pavements (scale: 0.0 to 1.0).
-4. **Impervious Surface Fraction:** Non-porous materials preventing rainwater infiltration and trapping heat.
+1. **Daytime Surface Heat (LST):** Satellite radiometry capturing peak summer thermal stress.
+2. **Tree & Shade Canopy Coverage:** Total vegetative protection and built transit shade.
+3. **Broadband Surface Albedo:** Solar reflectance of urban roofs and pavements (scale: 0.0–1.0).
+4. **Impervious Surface Fraction:** Non-porous materials trapping heat and blocking recharge.
 :::
 
 ::: {.column .card-accent-rose width="48%"}
-[Social Vulnerability Factors]{.card-title style="color: #fb7185;"}
+[Social Vulnerability Factors (Census ACS)]{.card-title style="color: #fb7185;"}
 
-1. **Age Demographics:** Percentage of total population aged 65 and older (physiological heat vulnerability).
-2. **Economic Hardship:** Percentage of population living below federal poverty thresholds (energy burden & AC repair constraints).
-3. **Racial Equity:** Percentage of non-white residents (addressing historical disparities in urban tree investments).
+1. **Senior Population (% Age 65+):** Acute physiological sensitivity to prolonged heat stress.
+2. **Economic Hardship (% Poverty):** Inability to afford soaring AC bills or HVAC maintenance.
+3. **Racial Equity (% Non-White):** Redressing historical underinvestment in neighborhood canopy.
 :::
 :::
 
 ::: {.callout-note}
-### The Core Policy Objective
+### Core Policy Objective
 Data-driven resource allocation that provides immediate heat relief while ensuring long-term community climate adaptation.
 :::
 
 ## Section 2: Data Science Retrospective & AI Leadership {.center data-background-color="#1a1c2e"}
 
-<span class="section-subtitle">From Algorithmic Focus to Stakeholder Buy-In: The Leadership in AI Paradigm</span>
+[From Algorithmic Focus to Stakeholder Buy-In: The Leadership in AI Paradigm]{.section-subtitle}
 
 ## An Honest Self-Reflection: How We Started
 
@@ -131,81 +118,78 @@ Data-driven resource allocation that provides immediate heat relief while ensuri
 ::: {.column .card-accent-amber width="48%"}
 [The Data Scientist's Instinct]{.card-title style="color: #fbbf24;"}
 
-- We initially chose this project driven by **interest and data availability**:
-  - High-resolution Landsat 9 and ECOSTRESS thermal rasters were free and accessible.
-  - Tempe's Open Data portal provided ready-to-use vector shapefiles and tree registries.
-  - The computational workflow was technically exciting and analytically clean.
-- **The Classic Pitfall:** As data scientists looking to make a difference, we jumped straight into geospatial regressions, Python scripts, and index scoring.
+- **Driven by Data Availability:** High-resolution Landsat 9 and municipal tree registries were readily accessible.
+- **Analytical Silo:** Jumped straight into spatial join algorithms, regression modeling, and priority index math.
+- **The Classic Pitfall:** As data scientists looking to make a difference, we solved an equation before speaking to the people living with the problem.
 :::
 
 ::: {.column .card-accent-rose width="48%"}
-[The Vital Missing Pillar: Stakeholders]{.card-title style="color: #fb7185;"}
+[The Missing Pillar: Stakeholders]{.card-title style="color: #fb7185;"}
 
-- **We should have started with the people of Tempe:**
-  - Frontline residents experiencing 115°F+ bus stops.
-  - City arborists managing irrigation limitations.
-  - Neighborhood associations facing utility easement conflicts.
-- **The Reality:** While our analytical model is mathematically sound and spatially precise, **we are missing community buy-in**.
-- **The Mandate:** Analytical models do not cool cities; people and policy do. Securing stakeholder buy-in is our immediate next step.
+- **Who We Needed First:** Frontline bus riders at unshaded stops, seniors with failing AC, and city arborists managing water budgets.
+- **The Reality:** While our analytical model is mathematically sound, **we are missing community buy-in**.
+- **The Mandate:** Algorithms diagnose risk; stakeholder trust transforms data into real-world cooling. Buy-in is our next milestone.
 :::
 :::
 
 ## AI Leadership Framework: From Vanity Metrics to Buy-In
 
-Grounded in leadership principles from **RAMP** ([ramplcs.com](https://ramplcs.com)): shifting organizations from passive assumptions to verified operational competency.
-
 ::: {.columns}
 ::: {.column .card width="32%"}
-[1. Rejecting Vanity Metrics]{.card-title}
+[1. Reject Vanity Metrics]{.card-title}
 
-- **The Trap:** Celebrating statistical elegance (e.g., R², complex neural nets, or millions of raster pixels) that produces zero real-world cooling.
-- **The RAMP Principle:** Shift from *"assuming impact"* to *"proving operational readiness."*
-- **Application:** Metrics must reflect actual human relief: shaded transit corridors, reduced heat ER visits, and lower summer utility bills.
+- **The Trap:** Celebrating high R² or raw pixel counts that produce zero real-world cooling.
+- **RAMP Principle:** Shift from *"assuming impact"* to *"proving operational readiness."*
+- **Tempe Action:** Measure human outcomes: shaded transit stops, lower electric bills, and reduced heat ER visits.
 :::
 
 ::: {.column .card width="32%"}
-[2. Human-in-the-Loop Governance]{.card-title}
+[2. Human-in-the-Loop]{.card-title}
 
-- **The Trap:** Treating algorithmic scoring as an infallible automated mandate.
-- **The RAMP Principle:** AI identifies gaps and diagnoses risk; humans provide the high-value coaching, ground truth, and contextual decisions.
-- **Application:** Algorithms highlight top-risk tracts (e.g., Tract 67, 72); neighborhood residents decide *where* and *what* gets planted.
+- **The Trap:** Treating algorithmic scoring as an automated top-down mandate.
+- **RAMP Principle:** AI diagnoses risk; humans provide coaching, context, and ground truth.
+- **Tempe Action:** Algorithms flag priority tracts; residents decide *where* and *what* gets planted.
 :::
 
 ::: {.column .card width="32%"}
-[3. The "Single Playbook" Alignment]{.card-title}
+[3. Single Playbook]{.card-title}
 
-- **The Trap:** City departments operating in silos (Forestry plants trees, Transportation paves roads, Health manages heat emergencies).
-- **The RAMP Principle:** A unified playbook as a single source of truth taught consistently across the entire organization.
-- **Application:** A unified MCDA platform aligning Forestry, Public Works, Sustainability, and Social Services.
+- **The Trap:** City departments operating in silos (Forestry, Transportation, Public Health).
+- **RAMP Principle:** A unified playbook taught and executed consistently across the city.
+- **Tempe Action:** A shared MCDA platform aligning Forestry, Public Works, Sustainability, and Social Services.
 :::
 :::
 
 ## Section 3: Data Quality Audit & The 0-Nodata Artifact {.center data-background-color="#1e1e2f"}
 
-<span class="section-subtitle">Diagnosing and Eliminating Spurious Correlations in Urban Spatial Extraction</span>
+[Diagnosing and Eliminating Spurious Correlations in Urban Spatial Extraction]{.section-subtitle}
 
 ## The Anomaly: The Spurious R² = 0.96 Model
 
-During initial Ordinary Least Squares (OLS) modeling of daytime Land Surface Temperature against tree density and albedo, the regression output produced alarming coefficients:
+::: {.columns}
+::: {.column width="54%"}
+[Initial Buggy OLS Output (N = 73)]{.card-title}
 
 ```
-                            Initial Buggy OLS Results
-==============================================================================
-Dep. Variable:             lst_f_mean   R-squared:                       0.960
-Model:                            OLS   Adj. R-squared:                  0.959
-==============================================================================
-                    coef    std err          t      P>|t|      [0.025      0.975]
-------------------------------------------------------------------------------
-const             3.9675      2.804      1.415      0.162      -1.625       9.560
-trees_per_km2     0.0048      0.005      0.888      0.377      -0.006       0.016
-albedo_mean     673.2346     17.518     38.431      0.000     638.296     708.174
-==============================================================================
+Dep. Variable: lst_f_mean    R-squared:      0.960
+Model:         OLS           Adj. R-squared: 0.959
+==================================================
+              coef   std err       t     P>|t|
+--------------------------------------------------
+const       3.9675     2.804   1.415     0.162
+trees/km2   0.0048     0.005   0.888     0.377
+albedo    673.2346    17.518  38.431     0.000
+==================================================
 ```
+:::
 
-::: {.callout-warning}
-### Physical Breakdown
-1. **Implausible Baseline:** Intercept of `3.97°F` for summer in the Sonoran desert.
-2. **Reversed Thermodynamics:** Positive albedo slope (`+673.23`) implying increased reflectivity drives extreme heating.
+::: {.column .card-accent-rose width="46%"}
+[Thermodynamic Breakdown]{.card-title style="color: #fb7185;"}
+
+- **Implausible Baseline:** Intercept of **`3.97°F`** for summer in the Sonoran desert (actual surface baseline exceeds `138°F`).
+- **Reversed Physics:** Positive albedo slope (**`+673.23`**) implies painting roofs white causes catastrophic superheating!
+- **Data Science Trap:** A superficial audit might celebrate `R² = 0.96`, deploying policy on completely corrupted physics.
+:::
 :::
 
 ## Root Cause: Unmasked Zonal Extraction
@@ -223,7 +207,7 @@ albedo_mean     673.2346     17.518     38.431      0.000     638.296     708.17
 :::
 
 ::: {.column width="46%"}
-![](../output/data_cleaning_audit_comparison.png){width="100%"}
+![](../output/data_cleaning_audit_comparison.png){.slide-img-contain}
 :::
 :::
 

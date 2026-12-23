@@ -1,73 +1,122 @@
 .reveal {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   color: #f1f5f9;
+  font-size: 24px;
 }
-.reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+.reveal h1 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.reveal h2 {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-weight: 700;
+  font-size: 1.95rem;
   letter-spacing: -0.02em;
+  margin-top: 0;
+  margin-bottom: 0.65rem;
+}
+.reveal p {
+  line-height: 1.35;
+  margin-top: 0.2rem;
+  margin-bottom: 0.45rem;
+}
+.reveal ul, .reveal ol {
+  line-height: 1.32;
+  margin-top: 0.2rem;
+  margin-bottom: 0.45rem;
+}
+.reveal li {
+  margin-bottom: 0.22rem;
+}
+.reveal li > p {
+  margin-top: 0;
+  margin-bottom: 0.15rem;
 }
 .reveal .slides section.center {
   text-align: center;
 }
+.reveal pre {
+  margin-top: 0.35rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.68em;
+  line-height: 1.25;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  border-radius: 8px;
+}
+.reveal pre code {
+  max-height: 480px;
+  padding: 0.75rem 1rem;
+}
+.reveal .callout {
+  margin-top: 0.5rem !important;
+  margin-bottom: 0.4rem !important;
+  padding: 0.5rem 0.85rem !important;
+  border-radius: 8px;
+  font-size: 0.9em;
+}
+.reveal .callout-title {
+  font-size: 0.95rem !important;
+  font-weight: 700;
+}
 .card {
   background: rgba(30, 41, 59, 0.75);
   border: 1px solid rgba(148, 163, 184, 0.2);
-  border-radius: 12px;
-  padding: 1.2rem 1.5rem;
-  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 0.85rem 1.15rem;
+  box-shadow: 0 8px 20px -4px rgba(0, 0, 0, 0.3);
   backdrop-filter: blur(8px);
 }
 .card-accent-emerald {
   background: rgba(6, 78, 59, 0.35);
   border: 1px solid rgba(52, 211, 153, 0.35);
-  border-radius: 12px;
-  padding: 1.2rem 1.5rem;
+  border-radius: 10px;
+  padding: 0.85rem 1.15rem;
 }
 .card-accent-amber {
   background: rgba(120, 53, 15, 0.35);
   border: 1px solid rgba(251, 191, 36, 0.35);
-  border-radius: 12px;
-  padding: 1.2rem 1.5rem;
+  border-radius: 10px;
+  padding: 0.85rem 1.15rem;
 }
 .card-accent-indigo {
   background: rgba(49, 46, 129, 0.35);
   border: 1px solid rgba(129, 140, 248, 0.35);
-  border-radius: 12px;
-  padding: 1.2rem 1.5rem;
+  border-radius: 10px;
+  padding: 0.85rem 1.15rem;
 }
 .card-accent-rose {
   background: rgba(136, 19, 55, 0.35);
   border: 1px solid rgba(251, 113, 133, 0.35);
-  border-radius: 12px;
-  padding: 1.2rem 1.5rem;
+  border-radius: 10px;
+  padding: 0.85rem 1.15rem;
 }
 .card-title {
   display: block;
-  font-size: 1.28rem;
+  font-size: 1.12rem;
   font-weight: 700;
   color: #38bdf8;
   margin-top: 0;
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.45rem;
   letter-spacing: -0.01em;
 }
 .card-subtitle {
   display: block;
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   font-style: italic;
   color: #94a3b8;
-  margin-top: -0.4rem;
-  margin-bottom: 0.65rem;
+  margin-top: -0.3rem;
+  margin-bottom: 0.45rem;
 }
 .badge {
   display: inline-block;
-  padding: 0.25rem 0.75rem;
-  font-size: 0.75rem;
+  padding: 0.18rem 0.55rem;
+  font-size: 0.68rem;
   font-weight: 700;
   text-transform: uppercase;
   border-radius: 9999px;
   letter-spacing: 0.05em;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.35rem;
 }
 .badge-primary { background: #0284c7; color: #ffffff; }
 .badge-secondary { background: #059669; color: #ffffff; }
@@ -75,16 +124,16 @@
 .badge-amber { background: #d97706; color: #ffffff; }
 .plant-img {
   width: 100%;
-  height: 290px;
+  height: 270px;
   object-fit: cover;
-  border-radius: 10px;
+  border-radius: 8px;
   border: 2px solid rgba(148, 163, 184, 0.25);
-  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
-  margin-bottom: 0.75rem;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.4);
+  margin-bottom: 0.55rem;
 }
 .table-custom {
   width: 100%;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   border-collapse: separate;
   border-spacing: 0;
   border-radius: 8px;
@@ -93,13 +142,13 @@
 .table-custom th {
   background-color: #1e293b;
   color: #38bdf8;
-  padding: 10px 14px;
+  padding: 8px 12px;
   text-align: left;
   font-weight: 700;
   border-bottom: 2px solid #334155;
 }
 .table-custom td {
-  padding: 8px 14px;
+  padding: 7px 12px;
   border-bottom: 1px solid rgba(51, 65, 85, 0.6);
   color: #cbd5e1;
 }
@@ -108,14 +157,22 @@
 }
 .metric-val {
   font-family: monospace;
-  font-size: 1.1em;
+  font-size: 1.05em;
   font-weight: 700;
   color: #38bdf8;
 }
 .section-subtitle {
-  font-size: 1.35rem;
+  font-size: 1.3rem;
   color: #38bdf8;
   font-weight: 500;
-  margin-top: 1.5rem;
+  margin-top: 1rem;
   display: block;
+}
+.slide-img-contain {
+  max-height: 480px;
+  width: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
 }
