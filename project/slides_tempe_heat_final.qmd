@@ -48,7 +48,7 @@ format:
 ## Strategic Goals Matrix: City of Tempe Framework
 
 ::: {.columns}
-::: {.column .card width="32%"}
+::: {.column .card width="29.5%"}
 <span class="badge badge-primary">Primary Mandate</span>
 [4.23 Urban Cooling]{.card-title}
 
@@ -58,7 +58,7 @@ format:
 - **Resilience:** Protect power grid, water resources, and economic vitality.
 :::
 
-::: {.column .card width="32%"}
+::: {.column .card width="29.5%"}
 <span class="badge badge-secondary">Secondary Goals</span>
 [Environmental Resilience]{.card-title}
 
@@ -69,7 +69,7 @@ format:
 - **5.18** Household Economic Stability
 :::
 
-::: {.column .card width="32%"}
+::: {.column .card .card-tertiary width="29.5%"}
 <span class="badge badge-tertiary">Tertiary Goals</span>
 [Community Well-Being]{.card-title}
 
@@ -135,7 +135,7 @@ Data-driven resource allocation that provides immediate heat relief while ensuri
 ## AI Leadership Framework: From Vanity Metrics to Buy-In
 
 ::: {.columns}
-::: {.column .card width="32%"}
+::: {.column .card width="29.5%"}
 [1. Reject Vanity Metrics]{.card-title}
 
 - **The Trap:** Celebrating high R² or raw pixel counts that produce zero real-world cooling.
@@ -143,7 +143,7 @@ Data-driven resource allocation that provides immediate heat relief while ensuri
 - **Tempe Action:** Measure human outcomes: shaded transit stops, lower electric bills, and reduced heat ER visits.
 :::
 
-::: {.column .card width="32%"}
+::: {.column .card width="29.5%"}
 [2. Human-in-the-Loop]{.card-title}
 
 - **The Trap:** Treating algorithmic scoring as an automated top-down mandate.
@@ -151,7 +151,7 @@ Data-driven resource allocation that provides immediate heat relief while ensuri
 - **Tempe Action:** Algorithms flag priority tracts; residents decide *where* and *what* gets planted.
 :::
 
-::: {.column .card width="32%"}
+::: {.column .card width="29.5%"}
 [3. Single Playbook]{.card-title}
 
 - **The Trap:** City departments operating in silos (Forestry, Transportation, Public Health).
@@ -532,6 +532,17 @@ Grounding interventions in verified botanical research:
 
 ::: {.columns}
 ::: {.column .card width="48%"}
+<div class="plant-thumb-pair">
+<div class="plant-thumb-card">
+<img src="images/Desert-Museum-palos-verdes.jpg" class="plant-thumb-img">
+<span class="plant-thumb-label">Palo Verde (Filtered Canopy)</span>
+</div>
+<div class="plant-thumb-card">
+<img src="images/ironwood-tree.png" class="plant-thumb-img">
+<span class="plant-thumb-label">Ironwood (Thermal Buffer)</span>
+</div>
+</div>
+
 [The Desert Microclimate Paradox]{.card-title}
 
 - Dense, non-native trees trap outgoing longwave radiation, keeping nighttime temperatures dangerously elevated.
@@ -539,6 +550,17 @@ Grounding interventions in verified botanical research:
 :::
 
 ::: {.column .card width="48%"}
+<div class="plant-thumb-pair">
+<div class="plant-thumb-card">
+<img src="images/trailing_indigo_brush.jpg" class="plant-thumb-img">
+<span class="plant-thumb-label">Indigo Bush (Living Cover)</span>
+</div>
+<div class="plant-thumb-card">
+<img src="images/centennial_desert_broom.jpg" class="plant-thumb-img">
+<span class="plant-thumb-label">Desert Broom (Remediation)</span>
+</div>
+</div>
+
 [Water & Soil Co-Benefits]{.card-title}
 
 - Low-water-use palette protects **Groundwater Supply (Goal 4.16)** and **Water Conservation (Goal 4.22)**.
@@ -546,115 +568,91 @@ Grounding interventions in verified botanical research:
 :::
 :::
 
-## Canopy Trees: Desert Museum Palo Verde & Velvet Mesquite
+## Desert Canopy Architecture: Nocturnal Cooling & Microclimates
 
 ::: {.columns}
 ::: {.column .card width="48%"}
-![](images/Desert-Museum-palos-verdes.jpg){.plant-img}
+<div class="plant-thumb-pair">
+<div class="plant-thumb-card">
+<img src="images/Desert-Museum-palos-verdes.jpg" class="plant-thumb-img">
+<span class="plant-thumb-label">Desert Museum Palo Verde</span>
+</div>
+<div class="plant-thumb-card">
+<img src="images/desert_willow.jpg" class="plant-thumb-img">
+<span class="plant-thumb-label">Desert Willow</span>
+</div>
+</div>
 
-[Desert Museum Palo Verde]{.card-title}
-[Parkinsonia x 'Desert Museum']{.card-subtitle}
+[The Sonoran Canopy Matrix]{.card-title}
 
-- **Microclimate Function:** Large, airy canopy providing scattered daytime shade that critically **allows heat to leave at night** (Middel et al. 2021).
-- **Urban Utility:** Rapid growth rate, thornless branches, brilliant yellow spring blossoms.
-- **Water Demand:** Ultra-low; highly drought-deciduous.
-- **Municipal Fit:** Arterial road medians, bus stops, and civic plazas.
+- **Filtered Daytime Shade:** Rather than dense, non-native broadleaf trees that trap heat, desert species (*Palo Verde, Mesquite, Ironwood, Desert Willow*) provide **dappled, airy shade**.
+- **Nocturnal Radiative Cooling:** Dappled canopies allow trapped daytime ground heat and longwave radiation to **escape into the cool night sky** (Middel et al. 2021).
+- **Seasonal Solar Optimization:** Deciduous architecture (Desert Willow) cools building envelopes in summer while allowing passive winter solar warming.
+- **Nurse-Tree Thermal Buffering:** Keystone desert species (*Olneya tesota*) create microclimate "fertile islands" moderating understory heat by up to **15°F**.
 :::
 
 ::: {.column .card width="48%"}
-![](images/Velvet_mesquite.jpg){.plant-img}
+<div class="plant-thumb-pair">
+<div class="plant-thumb-card">
+<img src="images/Velvet_mesquite.jpg" class="plant-thumb-img">
+<span class="plant-thumb-label">Velvet Mesquite</span>
+</div>
+<div class="plant-thumb-card">
+<img src="images/ironwood-tree.png" class="plant-thumb-img">
+<span class="plant-thumb-label">Desert Ironwood</span>
+</div>
+</div>
 
-[Velvet Mesquite]{.card-title}
-[Neltuma velutina]{.card-subtitle}
+[Water Stewardship & Municipal Resilience]{.card-title}
 
-- **Microclimate Function:** Dense umbrella canopy offering high-density shade in wide open public parks.
-- **Ecological Engine:** Nitrogen-fixing root nodules enrich depleted urban soils; deep taproots access deep groundwater.
-- **Resilience:** Survives extreme desert heat waves (>115°F) with zero thermal distress.
-- **Municipal Fit:** Neighborhood parks, school perimeters, and wide street verges.
+- **Zero Supplemental Turf Demand:** Protects **Groundwater Supply (Goal 4.16)** and advances **Water Conservation (Goal 4.22)** by eliminating thirsty lawn irrigation.
+- **Deep-Root Hydrological Anchoring:** Native taproots seek deep subterranean moisture and stabilize urban soils without buckling sidewalks or utility pipes.
+- **Biological Soil Enrichment:** Native leguminous desert trees fix atmospheric nitrogen directly into degraded urban roadside soils.
+- **Extreme Heat Survival:** Proven resilience in heat waves (>115°F) with zero thermal distress, supporting **Park Eco-System Health (Goal 4.21)**.
 :::
 :::
 
-## Canopy Trees: Desert Willow & Desert Ironwood
+## Living Understory: Soil Phytoremediation & Alley Quality
 
 ::: {.columns}
 ::: {.column .card width="48%"}
-![](images/desert_willow.jpg){.plant-img}
+<div class="plant-thumb-pair">
+<div class="plant-thumb-card">
+<img src="images/centennial_desert_broom.jpg" class="plant-thumb-img">
+<span class="plant-thumb-label">Centennial Desert Broom</span>
+</div>
+<div class="plant-thumb-card">
+<img src="images/australian_saltbrush.jpg" class="plant-thumb-img">
+<span class="plant-thumb-label">Australian Saltbush</span>
+</div>
+</div>
 
-[Desert Willow]{.card-title}
-[Chilopsis linearis]{.card-subtitle}
+[Phytoremediation & Biological Cleansing]{.card-title}
 
-- **Microclimate Function:** Deciduous architecture providing cool summer shade while **allowing winter solar warming** of home foundations.
-- **Urban Form:** Compact, graceful tree suitable for narrow utility easements, sidewalks, and residential rights-of-way.
-- **Biodiversity:** Abundant fragrant trumpet flowers supporting native pollinators and hummingbirds.
-- **Water Demand:** Low; thrives in well-drained desert soils.
+- **Heavy Metal Extraction (Haque et al. 2008):** Managed biomass of native groundcovers like **Centennial Desert Broom** bioaccumulates and removes heavy metals from urban fill and roadway soils.
+- **Rhizosphere Remediation (Lucero et al. 2011):** Salt-tolerant covers like **Australian Saltbush** foster diverse fungal/bacterial endophytes that break down excess urban nitrates and ammonia in runoff.
+- **Living Mulch Microclimates:** Dense prostrate groundcover mats cool the soil surface and suppress weeds without synthetic chemical herbicides.
+- **Soil Stabilization:** Leguminous covers like **Trailing Indigo Bush** root along trailing stems, binding slopes and roadway edges against erosion.
 :::
 
 ::: {.column .card width="48%"}
-![](images/ironwood-tree.png){.plant-img}
+<div class="plant-thumb-pair">
+<div class="plant-thumb-card">
+<img src="images/trailing_indigo_brush.jpg" class="plant-thumb-img">
+<span class="plant-thumb-label">Trailing Indigo Bush</span>
+</div>
+<div class="plant-thumb-card">
+<img src="images/blackfoot_daisy.JPG" class="plant-thumb-img">
+<span class="plant-thumb-label">Blackfoot Daisy</span>
+</div>
+</div>
 
-[Desert Ironwood]{.card-title}
-[Olneya tesota]{.card-subtitle}
+[Alley Quality & Reflective Living Surfaces]{.card-title}
 
-- **Sonoran Keystone:** The foundational "nurse tree" of the Sonoran Desert, moderating understory microclimates by up to 15°F.
-- **Thermal Buffer:** Extremely dense wood and foliage buffering surrounding street corridors against extreme thermal spikes.
-- **Longevity:** Can live hundreds of years with negligible municipal maintenance costs.
-- **Municipal Fit:** Public greenspaces, desert arboretums, and long-term civic corridors.
-:::
-:::
-
-## Phytoremediative Groundcovers: Broom & Saltbush
-
-::: {.columns}
-::: {.column .card width="48%"}
-![](images/centennial_desert_broom.jpg){.plant-img}
-
-[Centennial Desert Broom]{.card-title}
-[Baccharis 'Centennial']{.card-subtitle}
-
-- **Heavy Metal Phytoremediation:** Proven capacity to extract and bioaccumulate heavy metals from urban contaminated soils and mine tailings when leaves are pruned and managed (Haque et al. 2008).
-- **Erosion & Dust Control:** Dense, evergreen prostrate groundcover preventing particulate matter kick-up.
-- **Allergen Free:** Male hybrid selection produces zero airborne seed fluff.
-- **Fit:** Alleyways, highway embankments, and industrial edges.
-:::
-
-::: {.column .card width="48%"}
-![](images/australian_saltbrush.jpg){.plant-img}
-
-[Australian Saltbush]{.card-title}
-[Atriplex semibaccata]{.card-subtitle}
-
-- **Microbiome Diversity:** Hosts diverse fungal and bacterial endophytes, facilitating biological management of excess nitrates and ammonia (Lucero et al. 2011).
-- **Soil De-Salinization:** Bioaccumulates heavy metals and handles highly saline, alkaline desert road-runoff.
-- **Living Mulch:** Fast-spreading, drought-hardy mat cooling the soil surface.
-- **Fit:** Stormwater bioswales and alley quality corridors.
-:::
-:::
-
-## Living Groundcovers: Indigo Bush & Blackfoot Daisy
-
-::: {.columns}
-::: {.column .card width="48%"}
-![](images/trailing_indigo_brush.jpg){.plant-img}
-
-[Trailing Indigo Bush]{.card-title}
-[Dalea greggii]{.card-subtitle}
-
-- **Nitrogen-Fixing Groundcover:** Leguminous ground cover that naturally enriches poor desert soils.
-- **Erosion Control:** Feathery silver-green foliage roots at nodes, creating a durable weed-suppressing carpet.
-- **Water Conservation:** Thrives on natural rainfall once established; zero supplemental irrigation required.
-- **Fit:** Road medians, sloped alleyways, and park edges.
-:::
-
-::: {.column .card width="48%"}
-![](images/blackfoot_daisy.JPG){.plant-img}
-
-[Blackfoot Daisy]{.card-title}
-[Melampodium leucanthum]{.card-subtitle}
-
-- **High-Albedo Living Surface:** Covered in bright white daisy blooms that actively reflect solar radiation rather than absorbing it.
-- **Extreme Heat Hardiness:** Native perennial thriving in baking limestone rock gardens and asphalt margins.
-- **Pollinator Haven:** Fragrant honey aroma attracting native desert bees and butterflies throughout summer.
-- **Fit:** Curb bump-outs, pedestrian pathways, and urban streetscapes.
+- **Alley Quality Index (Goal 1.33):** Replacing bare, unpaved alley dirt with drought-hardy groundcovers suppresses airborne dust (PM10/PM2.5) and prevents monsoon flash erosion.
+- **High-Albedo Living Surfaces:** Low-water perennials like **Blackfoot Daisy** provide bright white floral coverage that **actively reflects solar radiation** without dark surface heat storage.
+- **Stormwater Bioswale Filtration:** Alkaline-tolerant desert groundcovers absorb and filter street runoff before contaminants reach deep aquifers.
+- **Continuous Pollinator Corridors:** Supports native desert pollinators and urban biodiversity across utility corridors and rights-of-way.
 :::
 :::
 
@@ -750,7 +748,7 @@ Alleyways & Disturbed Urban Soils ---> Phytoremediative Groundcovers
 ## From Algorithms to Trust: The Buy-In Roadmap
 
 ::: {.columns}
-::: {.column .card-accent-indigo width="32%"}
+::: {.column .card-accent-indigo width="29.5%"}
 [Step 1: Community Listening]{.card-title style="color: #a5b4fc;"}
 
 - **Where:** Tracts 67, 72, 19, 41, 66 (highest vulnerability scores).
@@ -758,7 +756,7 @@ Alleyways & Disturbed Urban Soils ---> Phytoremediative Groundcovers
 - **Goal:** Ground-truth model assumptions. Ask residents: *"Where do you walk? Where does heat hurt most? What shade do you want?"*
 :::
 
-::: {.column .card-accent-emerald width="32%"}
+::: {.column .card-accent-emerald width="29.5%"}
 [Step 2: Civic Co-Design]{.card-title style="color: #6ee7b7;"}
 
 - **Partners:** Tempe Tree Stewards, Neighborhood Associations, and Local Business Chambers.
@@ -766,7 +764,7 @@ Alleyways & Disturbed Urban Soils ---> Phytoremediative Groundcovers
 - **Goal:** Transform passive subjects into active environmental stewards.
 :::
 
-::: {.column .card-accent-amber width="32%"}
+::: {.column .card-accent-amber width="29.5%"}
 [Step 3: Verified Action]{.card-title style="color: #fcd34d;"}
 
 - **Platform:** RAMP-inspired Single Playbook dashboard.
