@@ -1,0 +1,364 @@
+/* Infographic Poster Stylesheet - Data4Good 2026 */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap');
+
+:root {
+  --bg-dark: #070d18;
+  --card-bg: rgba(15, 23, 42, 0.88);
+  --card-border: rgba(148, 163, 184, 0.22);
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --accent-cyan: #38bdf8;
+  --accent-blue: #0284c7;
+  --accent-emerald: #10b981;
+  --accent-amber: #f59e0b;
+  --accent-rose: #f43f5e;
+  --accent-indigo: #818cf8;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  margin: 0;
+  padding: 1.5rem;
+  line-height: 1.38;
+  font-size: 0.84rem;
+}
+
+.poster-container {
+  max-width: 1750px;
+  margin: 0 auto;
+}
+
+/* Header Banner */
+.poster-header {
+  background: linear-gradient(135deg, #0b192c 0%, #1e1b4b 50%, #062c21 100%);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 14px;
+  padding: 1.4rem 2rem;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.poster-title-area h1 {
+  font-size: 2.1rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.35rem 0;
+  background: linear-gradient(90deg, #ffffff 0%, #7dd3fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.poster-subtitle {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  font-weight: 500;
+  margin: 0;
+}
+
+.poster-authors-area {
+  text-align: right;
+}
+
+.author-names {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #38bdf8;
+  margin-bottom: 0.25rem;
+}
+
+.author-affiliation {
+  font-size: 0.8rem;
+  color: #cbd5e1;
+}
+
+/* Top Stat Ribbon */
+.stat-ribbon {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.stat-box {
+  background: rgba(30, 41, 59, 0.7);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 0.85rem 1.2rem;
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+.stat-num {
+  font-size: 1.9rem;
+  font-weight: 900;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--accent-cyan);
+  line-height: 1.1;
+  margin-bottom: 0.2rem;
+}
+
+.stat-label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+/* 3-Column Poster Grid */
+.poster-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1fr;
+  gap: 1.2rem;
+  align-items: start;
+}
+
+.poster-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+/* Infographic Cards */
+.info-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  padding: 1.1rem 1.3rem;
+  box-shadow: 0 10px 24px -6px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(8px);
+}
+
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+  padding-bottom: 0.5rem;
+}
+
+.info-card-title {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #f1f5f9;
+  letter-spacing: -0.01em;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Rubric Badges */
+.badge-iaf {
+  background: #312e81;
+  color: #c7d2fe;
+  border: 1px solid #6366f1;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badge-tempe {
+  background: #064e3b;
+  color: #a7f3d0;
+  border: 1px solid #10b981;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badge-takeaway {
+  background: #78350f;
+  color: #fde68a;
+  border: 1px solid #f59e0b;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badge-team {
+  background: #831843;
+  color: #fbcfe8;
+  border: 1px solid #f43f5e;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Bullet styling */
+.info-card ul {
+  margin: 0.3rem 0;
+  padding-left: 1.2rem;
+}
+
+.info-card li {
+  margin-bottom: 0.35rem;
+}
+
+.info-card p {
+  margin: 0.35rem 0;
+}
+
+/* Images & Visuals */
+.poster-img {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  margin: 0.6rem 0;
+}
+
+/* Compact Tables */
+.poster-table {
+  width: 100%;
+  font-size: 0.74rem;
+  border-collapse: collapse;
+  margin: 0.5rem 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.poster-table th {
+  background: #1e293b;
+  color: #38bdf8;
+  padding: 6px 9px;
+  text-align: left;
+  font-weight: 700;
+  border-bottom: 2px solid #334155;
+}
+
+.poster-table td {
+  padding: 5px 9px;
+  border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+  color: #cbd5e1;
+}
+
+.poster-table tr:nth-child(even) td {
+  background: rgba(30, 41, 59, 0.4);
+}
+
+.table-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+/* Plant Thumbnail Strip */
+.plant-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.plant-strip-item {
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 6px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.plant-strip-img {
+  width: 100%;
+  height: 62px;
+  object-fit: cover;
+  display: block;
+}
+
+.plant-strip-label {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #94a3b8;
+  padding: 0.2rem 0.25rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Code Snippet Box */
+.formula-box {
+  background: #020617;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 6px;
+  padding: 0.55rem 0.8rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.73rem;
+  color: #7dd3fc;
+  margin: 0.45rem 0;
+  overflow-x: auto;
+}
+
+/* Development Badges */
+.dev-badge-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+
+.dev-badge-card {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+}
+
+.dev-badge-name {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #f43f5e;
+  margin-bottom: 0.2rem;
+}
+
+.dev-badge-role {
+  font-size: 0.7rem;
+  color: #cbd5e1;
+  font-weight: 500;
+}
+
+.dev-badge-skill {
+  font-size: 0.67rem;
+  color: #94a3b8;
+  margin-top: 0.25rem;
+}
+
+/* Print Styles for PDF export */
+@media print {
+  body {
+    background: #070d18 !important;
+    padding: 0.5in;
+    font-size: 8.5pt;
+  }
+  @page {
+    size: 24in 16in; /* 3:2 landscape research poster ratio */
+    margin: 0;
+  }
+  .poster-container {
+    max-width: 100%;
+  }
+  .info-card {
+    break-inside: avoid;
+  }
+}
