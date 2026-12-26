@@ -562,17 +562,20 @@ margin: 0 auto;
 background: linear-gradient(135deg, #0b192c 0%, #1e1b4b 50%, #062c21 100%);
 border: 1px solid rgba(56, 189, 248, 0.35);
 border-radius: 14px;
-padding: 1.4rem 2rem;
+padding: 1.2rem 1.8rem;
 margin-bottom: 1.2rem;
 box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.6);
 display: flex;
 justify-content: space-between;
 align-items: center;
-flex-wrap: wrap;
-gap: 1rem;
+flex-wrap: nowrap;
+gap: 1.5rem;
+}
+.poster-title-area {
+flex: 1;
 }
 .poster-title-area h1 {
-font-size: 2.1rem;
+font-size: 2.05rem;
 font-weight: 900;
 letter-spacing: -0.03em;
 margin: 0 0 0.35rem 0;
@@ -581,10 +584,16 @@ background: linear-gradient(90deg, #ffffff 0%, #7dd3fc 100%);
 -webkit-text-fill-color: transparent;
 }
 .poster-subtitle {
-font-size: 1.05rem;
+font-size: 1.0rem;
 color: #94a3b8;
 font-weight: 500;
 margin: 0;
+}
+.poster-header-right {
+display: flex;
+align-items: center;
+gap: 1.4rem;
+flex-shrink: 0;
 }
 .poster-authors-area {
 text-align: right;
@@ -599,6 +608,34 @@ margin-bottom: 0.25rem;
 font-size: 0.8rem;
 color: #cbd5e1;
 }
+.header-qr-box {
+background: rgba(15, 23, 42, 0.75);
+border: 1px solid rgba(56, 189, 248, 0.35);
+border-radius: 8px;
+padding: 0.35rem 0.5rem;
+text-align: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+flex-shrink: 0;
+}
+.header-qr-img {
+width: 58px;
+height: 58px;
+background: white;
+border-radius: 4px;
+padding: 2px;
+display: block;
+}
+.header-qr-label {
+font-size: 0.62rem;
+font-weight: 700;
+color: #38bdf8;
+margin-top: 0.2rem;
+white-space: nowrap;
+}
 
 .stat-ribbon {
 display: grid;
@@ -608,6 +645,12 @@ margin-bottom: 1.2rem;
 }
 .stat-box {
 background: rgba(30, 41, 59, 0.7);
+border: 1px solid var(--card-border);
+border-radius: 10px;
+padding: 0.85rem 1.2rem;
+text-align: center;
+backdrop-filter: blur(8px);
+}
 border: 1px solid var(--card-border);
 border-radius: 10px;
 padding: 0.85rem 1.2rem;
@@ -867,17 +910,25 @@ break-inside: avoid;
 <!-- HEADER BANNER (Rubric Criterion 3: Title & Team Identification - 5 pts) -->
 <header class="poster-header">
 <div class="poster-title-area">
-<pre><code>&lt;h1&gt;Tempe Urban Heat Equity &amp; Resilient Cooling Decision-Support Framework&lt;/h1&gt;</code></pre>
+<h1>
+Tempe Urban Heat Equity &amp; Resilient Cooling Decision-Support Framework
+</h1>
 <p class="poster-subtitle">
 Multi-Sensor Geospatial Analytics, Data Quality Auditing, and Botanical Interventions for Municipal Climate Action
 </p>
 </div>
+<div class="poster-header-right">
 <div class="poster-authors-area">
 <div class="author-names">
 Filsan Musa · Joseph ‘Joop’ Stark · Quynh Nguyen · Vaishnavi Anish Kanse
 </div>
 <div class="author-affiliation">
 Data4Good 2026 Initiative · In Collaboration with City of Tempe Sustainability &amp; Resilience Office
+</div>
+</div>
+<div class="header-qr-box">
+<p><img role="img" aria-label="GitHub Repository QR Code" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAcIAAAHCAQAAAABUY/ToAAAC9klEQVR42u2cW2rsMBBEm3gBWtJs3UvyAgRKbPVLspwMIXDhcvyRTJypH1N0V1W3LO2X1y4gQYIE+VfIQ/R6Hfrj697W9B+ltX5vPz/p9fXf/UN+e4H8v5DGl6ZU0XutnqSpJ6VOvvR751euXwccAjlz6CotWoda9Yo0/uPIn+AQyCWHrNL0cuPVRy84BPItDlkbuzhkoqjzCg6BfEsPhZw2cp1yGj0E8nsOhS/b2g8/8GUgVxxKikdrjvKlqDlbpwI8W5CZQ4MvU+1jAZJ6tUso9biIOgTyQQ+lEvTqfKlu9XMbu4gEh0DOHOqZdNU61Fkiei+T65LTcAjkSlNvZuavilSsb/Uxh2xGKfE/ebYgBw75qMyU0daTIhuV1c4c/Qp1COSkqaur5nxZQ4sCVSX9CYdAzr4sh0QWKla7N1QknYTwbEHe69AumgopaWz0YV6teWYEh0DOHFIRHcZdzH55+Kg0Kz6R5dmCnPKhIJI3tBLZtaqg5N/gEMiBQ7eFoW7w2/ApthypQyAXvSwpI5c9YclMZ+e4iGcLMudDERKZAqra5HYT0dbGhP0hkEtv/3LSxNJZV9cprA7nD4dA3nqZG3xz9JYZubpO9EEPgVz4svBgvgoScZFN9bdhKYRnC3LqZTlAjLFYzO01WSzswoJccij7sikQikNmpeYTjHAI5L2X9Q42Hk9cp43MOkDeOJQ9WHj7GNQHww5hXgbysZfFyF6VtBee5ktEvlQNh0BOdcjfyjCF1XnSGjuz5EMgFxyyQCjLo1iqdnXdMyO8PciFHhIZXvTh8khkfG1MqfgykA++zA4DSXE5bR1s+L57NZ4tyEFTx6qZV5oYwU7TNOZlIG91SFznqOKZmlesgnC+DORjL/Nyk14Roxwyr5byIeoQyJWm9oHqkaPEtI3mtp58CORPHPIOJrGhNlg38iGQzxySwZdZzRFJZ6WpQyC/1UNtPJ44vWCYs9Ig3/Fl+ZhHDF7HpWp20EA+5kO8BR4kSJD/APkJVNKymKQLRXEAAAAASUVORK5CYII=" class="header-qr-img img-fluid" alt="GitHub Repository QR Code"></p>
+<p><span class="header-qr-label">GitHub Repo</span></p>
 </div>
 </div>
 </header>

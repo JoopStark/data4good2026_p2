@@ -63,12 +63,13 @@
   fill: gradient.linear(rgb("#0b192c"), rgb("#1e1b4b"), rgb("#062c21"), angle: 135deg),
   stroke: 2pt + rgb("#38bdf8").transparentize(40%),
   radius: 12pt,
-  inset: 18pt,
+  inset: 16pt,
   width: 100%,
   [
     #grid(
-      columns: (1fr, auto),
-      align: (left + horizon, right + horizon),
+      columns: (1fr, auto, auto),
+      gutter: 16pt,
+      align: (left + horizon, right + horizon, right + horizon),
       [
         #text(size: 28pt, weight: "black", fill: rgb("#ffffff"))[Tempe Urban Heat Equity & Resilient Cooling Decision-Support Framework] \
         #v(4pt)
@@ -78,6 +79,21 @@
         #text(size: 13pt, weight: "bold", fill: rgb("#38bdf8"))[Filsan Musa · Joseph 'Joop' Stark · Quynh Nguyen · Vaishnavi Anish Kanse] \
         #v(4pt)
         #text(size: 11pt, fill: rgb("#cbd5e1"))[Data4Good 2026 · In Collaboration with City of Tempe Sustainability & Resilience Office]
+      ],
+      [
+        #block(
+          fill: rgb("#0f172a"),
+          stroke: 1pt + rgb("#38bdf8").transparentize(40%),
+          radius: 8pt,
+          inset: 6pt,
+          align(center)[
+            #block(fill: white, inset: 3pt, radius: 4pt)[
+              #image("images/github_qr.png", width: 46pt, height: 46pt)
+            ]
+            #v(2pt)
+            #text(size: 7.5pt, weight: "bold", fill: rgb("#38bdf8"))[GitHub Repo]
+          ]
+        )
       ]
     )
   ]
