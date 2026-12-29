@@ -225,3 +225,95 @@
   border: 1px solid #334155;
   box-shadow: 0 8px 20px rgba(0,0,0,0.5);
 }
+
+/* IAF Domain & Rubric Badges */
+.badge-iaf {
+  background: #312e81;
+  color: #c7d2fe;
+  border: 1px solid #6366f1;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: inline-block;
+  margin-bottom: 0.35rem;
+}
+
+.badge-tempe {
+  background: #064e3b;
+  color: #a7f3d0;
+  border: 1px solid #10b981;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: inline-block;
+  margin-bottom: 0.35rem;
+}
+
+.badge-takeaway {
+  background: #78350f;
+  color: #fde68a;
+  border: 1px solid #f59e0b;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: inline-block;
+  margin-bottom: 0.35rem;
+}
+
+.badge-team {
+  background: #831843;
+  color: #fbcfe8;
+  border: 1px solid #f43f5e;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: inline-block;
+  margin-bottom: 0.35rem;
+}
+
+.badge-status-done {
+  background: rgba(16, 185, 129, 0.2);
+  color: #34d399;
+  border: 1px solid #059669;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.badge-status-proposed {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fbbf24;
+  border: 1px solid #d97706;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.formula-box {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-left: 4px solid #38bdf8;
+  border-radius: 6px;
+  padding: 0.6rem 0.9rem;
+  font-family: monospace;
+  font-size: 0.82rem;
+  color: #e2e8f0;
+  margin: 0.4rem 0;
+}
+

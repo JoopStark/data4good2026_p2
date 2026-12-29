@@ -112,7 +112,7 @@ format:
 
 **The Data Quality Audit (Credibility Moment):** An initial regional OLS regression produced a spurious correlation of `R² = 0.96` with a baseline of `3.97°F` and an absurd albedo slope of `+673.23` (implying white roofs cause extreme heating).
 
-![](../output/data_cleaning_audit_comparison.png){.poster-img fig-alt="Data Cleaning Audit Comparison"}
+![](output/data_cleaning_audit_comparison.png){.poster-img fig-alt="Data Cleaning Audit Comparison"}
 
 - **Root Cause:** Maricopa County Census layer (73 tracts) mismatched Tempe's bounding box; missing nodata tags caused `zonal_stats` to zero-pad outer areas, artificially downscaling peripheral tract means.
 - **The Fix:** Explicit nodata masking (`nodata = 0.0`) and clipping to 41 Tempe tracts restored physically verified baseline: `R² = 0.024`, intercept `138.75°F`, albedo slope `-3.94`.
@@ -150,7 +150,7 @@ Priority_Score = (0.35 * LST_norm + 0.20 * Albedo_inv_norm + 0.25 * NDVI_inv_nor
 
 **Public Street Trees vs. Total Satellite Canopy:** City street tree inventory exhibits weak cooling correlation (`r = -0.12`) because it omits private yards, campus greenspaces, and parks. Total satellite canopy (NDVI) reveals an 83% stronger signal (`r = -0.22`, slope `-14.85°F` per NDVI unit). Every 0.1 NDVI increase yields an estimated **1.5°F surface cooling**.
 
-![](../output/heat_drivers_comparison.png){.poster-img fig-alt="Heat Drivers Comparison"}
+![](output/heat_drivers_comparison.png){.poster-img fig-alt="Heat Drivers Comparison"}
 
 **Multivariate OLS Regression (Tempe Core N = 39):**
 
@@ -166,7 +166,7 @@ LST = 141.14 - 0.0015*(trees/km²) - 4.91*(albedo) - 14.85*(NDVI)   [R² = 0.063
 <span class="badge-iaf">IAF Domain V · Results</span>
 </div>
 
-![](../output/tempe_heat_equity_3panel_map.png){.poster-img fig-alt="Tempe Heat Equity 3-Panel Map"}
+![](output/tempe_heat_equity_3panel_map.png){.poster-img fig-alt="Tempe Heat Equity 3-Panel Map"}
 
 <table class="poster-table">
 <thead>
