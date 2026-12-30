@@ -97,14 +97,17 @@ Instead of a generic "plant more trees everywhere" recommendation, each priority
 
 ---
 
-## 5. Decision-Support Deliverables for City Planners
+## 5. Final Decision-Support Deliverables
 
-The complete ranked dataset is available for direct import into GIS software or Microsoft Excel:
+The final submission deliverables directly meet all criteria of the Data4Good 2026 100-point rubric and the INFORMS Analytics Framework (IAF):
+- **[`FINAL_Tempe_Heat_Equity_Slideshow.html`](FINAL_Tempe_Heat_Equity_Slideshow.html):** Comprehensive 41-slide interactive Reveal.js presentation covering all 7 IAF domains, City of Tempe strategic alignment (Goal 4.23), empirical findings (NDVI vs. street trees), data cleaning audit, Sonoran botanical interventions, RAMP AI leadership, key take-aways, and team learning reflections.
+- **[`FINAL_Tempe_Heat_Equity_Slideshow.qmd`](FINAL_Tempe_Heat_Equity_Slideshow.qmd):** Quarto source file for the final slideshow presentation.
+- **[`FINAL_Tempe_Heat_Equity_Infographic.html`](FINAL_Tempe_Heat_Equity_Infographic.html):** Self-contained, responsive research infographic poster with full rubric crosswalk, interactive maps, and plant palettes.
+- **[`FINAL_Tempe_Heat_Equity_Infographic.pdf`](FINAL_Tempe_Heat_Equity_Infographic.pdf):** High-resolution, publication-ready PDF poster formatted for conference printing.
+- **[`FINAL_Tempe_Heat_Equity_Infographic.qmd`](FINAL_Tempe_Heat_Equity_Infographic.qmd):** Quarto source file for the infographic poster.
 - **[`output/tempe_priority_tracts.csv`](output/tempe_priority_tracts.csv):** Ranked tabular file with priority scores, ranks, physical attributes, demographic metrics, and actionable policy rationales.
 - **[`output/tempe_priority_tracts.geojson`](output/tempe_priority_tracts.geojson):** Geospatial layer ready for ArcGIS Online, QGIS, or the City of Tempe GIS portal.
 - **[`heat_equity_intervention_mapper.ipynb`](heat_equity_intervention_mapper.ipynb):** Comprehensive, fully-executed report notebook containing all statistical analyses, before/after regressions, and high-resolution maps.
-- **[`slides_tempe_heat_kids.qmd`](slides_tempe_heat_kids.qmd):** Engaging Quarto reveal.js presentation geared towards a 5th-grade level, using friendly analogies (black shirts vs. white shirts, flying thermometers, tree superpowers, caring for grandparents).
-- **[`slides_tempe_heat_technical.qmd`](slides_tempe_heat_technical.qmd):** Professional technical Quarto reveal.js presentation for municipal leaders, GIS analysts, and data scientists, detailing the 0-nodata audit, Landsat formulas, MCDA weighting, and policy tool alignment.
 
 ---
 
@@ -112,36 +115,45 @@ The complete ranked dataset is available for direct import into GIS software or 
 
 ```
 data4good2026_2p/
-├── heat_equity_intervention_mapper.ipynb  # Flagship report notebook with pre-rendered results
-├── slides_tempe_heat_kids.qmd             # Quarto slideshow (5th grade audience)
-├── slides_tempe_heat_technical.qmd        # Quarto slideshow (Technical / Municipal audience)
-├── build_dataset.py                       # Master dataset extraction & zonal stats pipeline
-├── requirements.txt                       # Project dependencies
-├── README.md                              # Portfolio narrative & documentation
+├── FINAL_Tempe_Heat_Equity_Slideshow.html    # Standalone Reveal.js final presentation (Rubric & IAF aligned)
+├── FINAL_Tempe_Heat_Equity_Slideshow.qmd     # Quarto source for final slideshow
+├── FINAL_Tempe_Heat_Equity_Infographic.html  # Standalone interactive final infographic poster
+├── FINAL_Tempe_Heat_Equity_Infographic.pdf   # Publication-ready PDF final poster
+├── FINAL_Tempe_Heat_Equity_Infographic.qmd   # Quarto source for final poster
+├── FINAL_Tempe_Heat_Equity_Infographic.typ   # Typst source for final poster
+├── heat_equity_intervention_mapper.ipynb     # Flagship report notebook with pre-rendered results
+├── plot_ecostress_vs_trees.ipynb             # Multi-sensor diurnal ECOSTRESS validation notebook
+├── build_dataset.py                          # Master dataset extraction & zonal stats pipeline
+├── slides_style.css                          # Stylesheet for Reveal.js presentation
+├── poster_style.css                          # Stylesheet for infographic poster
+├── requirements.txt                          # Project dependencies
+├── README.md                                 # Portfolio narrative & documentation
+├── images/                                   # Curated botanical photos & QR assets
 ├── data/
 │   ├── Age_and_Sex_-_ACS_2017-2021_-_Tempe_Tracts.geojson  # Census ACS demographics
 │   ├── City_of_Tempe_2022_Community_Survey_Data.geojson    # Resident satisfaction survey
 │   ├── temp_tree2021.geojson                               # City of Tempe tree inventory
 │   └── tif/
-│       ├── tempe_temp.tif                 # Landsat 30m summer daytime LST (°F)
-│       ├── tempe_albedo.tif               # Landsat broadband shortwave surface albedo
-│       └── tempe_ndvi.tif                 # Landsat 30m satellite NDVI vegetation index
+│       ├── tempe_temp.tif                    # Landsat 30m summer daytime LST (°F)
+│       ├── tempe_albedo.tif                  # Landsat broadband shortwave surface albedo
+│       └── tempe_ndvi.tif                    # Landsat 30m satellite NDVI vegetation index
 ├── output/
-│   ├── tempe_priority_tracts.csv          # Ranked planning decision table
-│   ├── tempe_priority_tracts.geojson      # Ranked priority tracts GIS layer
-│   ├── tempe_heat_dataset.csv             # Cleaned master dataset CSV
-│   ├── tempe_heat_dataset.geojson         # Cleaned master dataset GeoJSON
-│   ├── tempe_heat_equity_3panel_map.png   # 3-Panel publication map
-│   ├── heat_drivers_comparison.png        # Physical predictors vs LST scatter plots
-│   └── data_cleaning_audit_comparison.png # Before vs After nodata bug correction
+│   ├── tempe_priority_tracts.csv             # Ranked planning decision table
+│   ├── tempe_priority_tracts.geojson         # Ranked priority tracts GIS layer
+│   ├── tempe_heat_dataset.csv                # Cleaned master dataset CSV
+│   ├── tempe_heat_dataset.geojson            # Cleaned master dataset GeoJSON
+│   ├── tempe_heat_equity_3panel_map.png      # 3-Panel publication map
+│   ├── heat_drivers_comparison.png           # Physical predictors vs LST scatter plots
+│   └── data_cleaning_audit_comparison.png    # Before vs After nodata bug correction
+├── archive/                                  # Archived exploratory drafts, legacy scripts & notes
 └── src/
-    ├── config.py                          # Central path configuration & CRS standards
-    ├── ndvi_extractor.py                  # Planetary Computer Landsat NDVI extractor
-    ├── albedo_extractor.py                # Landsat shortwave albedo extractor
-    ├── priority_index.py                  # Heat Vulnerability Index & Policy Classifier
-    ├── raster_utils.py                    # Nodata-aware zonal stats functions
-    ├── vector_utils.py                    # Spatial join, demographic, & geometry tools
-    └── generate_visualizations.py         # Matplotlib figure generation suite
+    ├── config.py                             # Central path configuration & CRS standards
+    ├── ndvi_extractor.py                     # Planetary Computer Landsat NDVI extractor
+    ├── albedo_extractor.py                   # Landsat shortwave albedo extractor
+    ├── priority_index.py                     # Heat Vulnerability Index & Policy Classifier
+    ├── raster_utils.py                       # Nodata-aware zonal stats functions
+    ├── vector_utils.py                       # Spatial join, demographic, & geometry tools
+    └── generate_visualizations.py            # Matplotlib figure generation suite
 ```
 
 ---
@@ -179,17 +191,13 @@ python3 -m src.generate_visualizations
 jupyter notebook heat_equity_intervention_mapper.ipynb
 ```
 
-### 5. Render or Preview Quarto Slideshows
+### 5. Render Final Quarto Deliverables
 ```bash
-# Preview the 5th-grade deck in your browser
-quarto preview slides_tempe_heat_kids.qmd
+# Render the final interactive slideshow (Reveal.js)
+quarto render FINAL_Tempe_Heat_Equity_Slideshow.qmd
 
-# Preview the technical deck in your browser
-quarto preview slides_tempe_heat_technical.qmd
-
-# Or render both to self-contained HTML
-quarto render slides_tempe_heat_kids.qmd
-quarto render slides_tempe_heat_technical.qmd
+# Render the final infographic poster (HTML)
+quarto render FINAL_Tempe_Heat_Equity_Infographic.qmd
 ```
 
 ---

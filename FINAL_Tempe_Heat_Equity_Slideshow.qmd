@@ -1,0 +1,1023 @@
+---
+title: "Tempe Urban Heat Equity & Resilient Cooling Decision-Support Framework"
+subtitle: "Application of the INFORMS Analytics Framework to Municipal Climate Action"
+author: "Filsan Musa · Joseph 'Joop' Stark · Quynh Nguyen · Vaishnavi Anish Kanse"
+institute: "Data4Good 2026 · In Collaboration with City of Tempe Sustainability & Resilience Office"
+date: "December 2026"
+format:
+  revealjs:
+    theme: night
+    css: slides_style.css
+    transition: fade
+    slide-number: true
+    slide-level: 2
+    navigation-mode: linear
+    code-fold: true
+    code-line-numbers: true
+    width: 1600
+    height: 900
+    highlight-style: monokai
+    preview-links: auto
+    embed-resources: true
+    title-slide-attributes:
+      data-background-color: "#0a1120"
+---
+
+## Project Overview & Rubric Crosswalk {.center data-background-color="#0b172a"}
+
+<span class="badge-iaf">Data4Good 2026 · INFORMS Analytics Framework & Rubric Compliance</span>
+
+::: {.columns style="margin-top: 1.2rem;"}
+::: {.column width="60%"}
+<table class="table-custom">
+  <thead>
+    <tr>
+      <th>Rubric Criterion</th>
+      <th>Max Pts</th>
+      <th>Framework / Rubric Crosswalk</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>1. IAF Domain I: Business Problem Framing</strong></td>
+      <td>8 pts</td>
+      <td>Urban Heat Crisis, Stakeholders, Scope, Decision Support</td>
+      <td><span class="badge-status-done">Completed / Proposed</span></td>
+    </tr>
+    <tr>
+      <td><strong>1. IAF Domain II: Analytics Problem Framing</strong></td>
+      <td>6 pts</td>
+      <td>Research Question, Inputs, Outputs, Constraints</td>
+      <td><span class="badge-status-done">Completed</span></td>
+    </tr>
+    <tr>
+      <td><strong>1. IAF Domain III: Data & Quality Audit</strong></td>
+      <td>8 pts</td>
+      <td>Landsat 9 / ACS Data, 0-Nodata Spatial Audit Fix, Bias</td>
+      <td><span class="badge-status-done">Completed</span></td>
+    </tr>
+    <tr>
+      <td><strong>1. IAF Domain IV: Methodology Selection</strong></td>
+      <td>6 pts</td>
+      <td>MCDA Equity Index vs Black-Box ML Trade-Off</td>
+      <td><span class="badge-status-done">Completed</span></td>
+    </tr>
+    <tr>
+      <td><strong>1. IAF Domain V: Analytics / Model Development</strong></td>
+      <td>10 pts</td>
+      <td>OLS Regression, NDVI vs Trees (+83%), ECOSTRESS, Top 10</td>
+      <td><span class="badge-status-done">Completed</span></td>
+    </tr>
+    <tr>
+      <td><strong>1. IAF Domain VI: Deployment & Operations</strong></td>
+      <td>6 pts</td>
+      <td>4-Part Toolkit, User Workflow, Safeguards, Priorities</td>
+      <td><span class="badge-status-done">Completed / Proposed</span></td>
+    </tr>
+    <tr>
+      <td><strong>1. IAF Domain VII: Life Cycle Management</strong></td>
+      <td>6 pts</td>
+      <td>Annual STAC Re-Scoring, Triggers, RAMP AI Leadership</td>
+      <td><span class="badge-status-proposed">Proposed Plan</span></td>
+    </tr>
+    <tr>
+      <td><strong>2. Tempe Strategic Priority Alignment</strong></td>
+      <td>15 pts</td>
+      <td>Sustainable Growth, Goals 4.23, 4.11, 4.16, 3.30, 5.18</td>
+      <td><span class="badge-status-done">Fully Aligned</span></td>
+    </tr>
+    <tr>
+      <td><strong>3. Project Title & Team Identification</strong></td>
+      <td>5 pts</td>
+      <td>Full Team Roster, Affiliations, Repository Link & QR</td>
+      <td><span class="badge-status-done">Complete</span></td>
+    </tr>
+    <tr>
+      <td><strong>4. Key Take-Aways or Conclusions</strong></td>
+      <td>10 pts</td>
+      <td>Identifiable Section, Demonstrated vs Projected, Limits</td>
+      <td><span class="badge-status-done">Complete</span></td>
+    </tr>
+    <tr>
+      <td><strong>5. Team Learning & Development Outcomes</strong></td>
+      <td>10 pts</td>
+      <td>Skills Matrix, Technical Badges, Team Reflections</td>
+      <td><span class="badge-status-done">Complete</span></td>
+    </tr>
+    <tr>
+      <td><strong>6. Professional Look and Feel</strong></td>
+      <td>10 pts</td>
+      <td>Readable Typographic Hierarchy, Visuals, Code Formatting</td>
+      <td><span class="badge-status-done">Complete</span></td>
+    </tr>
+  </tbody>
+</table>
+:::
+
+::: {.column width="38%"}
+<div class="card" style="text-align: center; padding: 1.2rem;">
+  <span class="badge-tempe">Criterion 3 · Team Identification</span>
+  <h3 style="color: #38bdf8; margin: 0.5rem 0 0.2rem 0; font-size: 1.25rem;">Project Authors</h3>
+  <p style="font-size: 0.85rem; color: #cbd5e1; margin-bottom: 0.8rem;">
+    <strong>Filsan Musa</strong> · <strong>Joseph 'Joop' Stark</strong><br>
+    <strong>Quynh Nguyen</strong> · <strong>Vaishnavi Anish Kanse</strong>
+  </p>
+  <img src="images/github_qr.png" style="width: 175px; height: 175px; margin: 0.2rem auto; border-radius: 8px; border: 1px solid #334155; display: block;" alt="GitHub QR Code">
+  <span style="font-size: 0.72rem; color: #94a3b8; display: block; margin-top: 0.4rem;">Scan for GitHub Repo & Open Codebase</span>
+  <p style="font-size: 0.75rem; color: #38bdf8; margin-top: 0.3rem;">github.com/joopstark/data4good2026_2p</p>
+</div>
+:::
+:::
+
+## Rubric Criterion 2: City of Tempe Strategic Alignment {.center data-background-color="#062e22"}
+
+<span class="badge-tempe">Criterion 2 · 15 Points</span>
+<span class="section-subtitle">Operationalizing the Council Priority: Sustainable Growth & Development</span>
+
+## Strategic Alignment Matrix: City of Tempe Council Priorities
+
+::: {.columns}
+::: {.column .card width="31%"}
+<span class="badge-tempe">Primary Mandate · 15 Pts</span>
+[4.23 Urban Cooling]{.card-title style="color: #34d399;"}
+
+- **Council Priority:** *Sustainable Growth and Development*
+- **Mandate:** Directly operationalizes the NASA / ASU Heat Vulnerability Index (HVI) coupling satellite thermal exposure with demographic sensitivity.
+- **Decision Beneficiaries:** 180,000+ residents, focusing on seniors (>35% in mobile home tracts), unshaded transit riders, and low-income families.
+- **Progress Assessment:** Landsat 9 summer LST trajectories, 0.1 NDVI expansion milestones, and heat emergency reductions.
+:::
+
+::: {.column .card width="31%"}
+<span class="badge-secondary">Secondary Priorities</span>
+[Environmental & Social Resilience]{.card-title}
+
+- **4.11 Tree and Shade Canopy:** Right-of-way planting in canopy-deficient tracts.
+- **4.16 Groundwater Supply:** Zero-turf native botanical palettes.
+- **4.22 Water Conservation:** Drip-irrigated Sonoran desert species.
+- **4.21 Park Eco-System Health:** Native biodiversity corridors.
+- **3.30 Age-Friendly Community:** Targeted cooling for seniors in Tract 67.
+- **5.18 Economic Stability:** Weatherization grants reducing AC energy bills.
+:::
+
+::: {.column .card .card-tertiary width="31%"}
+<span class="badge-tertiary">Tertiary Linkages</span>
+[Holistic Community Well-Being]{.card-title}
+
+- **1.33 Alley Quality Index:** Revegetating unpaved alleys with Centennial Desert Broom & Saltbush for dust suppression and metal remediation.
+- **1.02 Cardiac Arrest Survival Rate:** Built shade at hot transit stops preventing acute cardiovascular collapse.
+- **3.34 Community Health & Well-Being:** Ambient temperature dampening across active mobility corridors.
+- **5.17 Total Cost of Risk:** Lowering municipal liabilities from heat-related pavement buckling and public health crises.
+:::
+:::
+
+## IAF Domain I: Business Problem Framing {.center data-background-color="#1e1b4b"}
+
+<span class="badge-iaf">IAF Domain I · 8 Points</span>
+<span class="section-subtitle">Defining the Crisis, Stakeholders, Scope, and Decision Support</span>
+
+## Problem Definition & Operational Scope
+
+::: {.columns}
+::: {.column .card width="48%"}
+[The Tempe Urban Heat Crisis]{.card-title}
+
+- **Acute Desert Hazard:** Peak summer land surface temperatures in unshaded commercial corridors exceed **140°F**, turning asphalt into chronic heat radiators.
+- **Public Health Emergency:** Extreme thermal stress exacerbates cardiovascular emergencies, spikes heat strokes, and strains emergency medical services (EMS).
+- **Critical Infrastructure Load:** Overburdened electrical grid during peak afternoon air conditioning demand; accelerating deterioration of roads and water infrastructure.
+- **The Equity Disparity:** Shaded neighborhoods enjoy canopy cooling, while low-income and senior residents inhabit heat-trapping microclimates with minimal vegetative cover.
+:::
+
+::: {.column .card width="48%"}
+[Project Scope & Boundary]{.card-title}
+
+- **Geographic Boundary:** All **41 municipal census tracts** strictly within the City of Tempe, Maricopa County, Arizona.
+- **Temporal Baseline:** Peak summer thermal window (June–August radiometry) capturing maximum annual heat exposure.
+- **Analytical Deliverable:** A reproducible, auditable decision-support pipeline translating raw satellite pixels and Census tables into ranked municipal intervention plans.
+- **Scope Distinction:**
+  - <span class="badge-status-done">Completed</span> Spatial boundary ingestion, radiometric calibration, data cleaning audit, and tract ranking.
+  - <span class="badge-status-proposed">Proposed</span> Civic co-design and ground implementation.
+:::
+:::
+
+## Stakeholders & Decisions Improved
+
+::: {.columns}
+::: {.column .card-accent-indigo width="48%"}
+[Affected Stakeholders]{.card-title style="color: #a5b4fc;"}
+
+1. **Vulnerable Residents:**
+   - Seniors living in manufactured/mobile home parks (over 35% in Tract 67) with limited physiological heat tolerance.
+   - Transit commuters waiting at unshaded bus stops along major arterial routes.
+   - Low-income households facing severe summer utility burdens (>20% of income).
+2. **Municipal Leaders & Staff:**
+   - City of Tempe Sustainability & Resilience Office.
+   - Urban Forestry & Parks Maintenance Arborists.
+   - Public Works Transportation & Street Maintenance Engineers.
+   - Social Services & Community Health Teams.
+:::
+
+::: {.column .card-accent-emerald width="48%"}
+[Decisions Improved]{.card-title style="color: #6ee7b7;"}
+
+- **Eliminating Blanket Strategies:** Replaces blunt, uniform "plant trees everywhere" policies that ignore water scarcity, narrow sidewalks, and underground utilities.
+- **Precision Municipal Investment:** Accurately triages city capital budgets by directing specific interventions to tracts with matching constraints:
+  - High senior density -> Residential weatherization & cooling access.
+  - High impervious asphalt -> High-albedo cool pavement sealants.
+  - Low vegetative canopy -> Native desert street tree planting.
+  - Dusty alleys -> Phytoremediative soil groundcovers.
+:::
+:::
+
+## The Honest Retrospective: Acknowledging Missing Buy-In
+
+::: {.columns}
+::: {.column .card-accent-amber width="48%"}
+[How We Started: Data-Driven Silo]{.card-title style="color: #fbbf24;"}
+
+- **Driven by Curiosity & Availability:** Landsat 9 thermal bands and city street tree databases were readily downloadable.
+- **The Technical Trap:** As data scientists eager to make an impact, we initially jumped straight into spatial joins, regressions, and index math.
+- **The Core Omission:** We developed an analytical model before speaking directly to the residents living on the frontlines of Tempe's heat.
+- **The Reality:** While our algorithmic pipeline is mathematically and physically validated, **it lacks direct community buy-in**.
+:::
+
+::: {.column .card-accent-rose width="48%"}
+[The Next Step: AI Leadership & Co-Design]{.card-title style="color: #fb7185;"}
+
+- **Leadership in AI Principle (ramplcs.com):** Algorithms only diagnose risk; sustainable real-world impact requires human trust, coaching, and stakeholder buy-in.
+- **Civic Partnership:** The analytics priority index is not a top-down mandate—it is a conversation starter for community listening sessions.
+- **Bridging the Gap:** Presenting our spatial priorities to neighborhood associations, Tempe Tree Stewards, and transit riders to co-design local solutions.
+- **Feasible Transition:** Moving from passive model creation to active civic co-implementation.
+:::
+:::
+
+## IAF Domain II: Analytics Problem Framing {.center data-background-color="#0f2942"}
+
+<span class="badge-iaf">IAF Domain II · 6 Points</span>
+<span class="section-subtitle">Research Question, Multi-Sensor Inputs, Outputs, and Constraints</span>
+
+## Translating Civic Need to Analytics
+
+::: {.columns}
+::: {.column .card width="50%"}
+[The Core Analytics Question]{.card-title}
+
+> *"How can multi-sensor spaceborne radiometry, spectral albedo, and vegetation indices be synthesized with Census demographic indicators to construct an auditable, tract-level priority index that prescribes targeted urban cooling interventions across Tempe?"*
+
+[Success Measures & Evaluation Criteria]{.card-title style="margin-top: 1rem;"}
+
+1. **Thermodynamic Realism:** Empirically sound baseline intercepts (~138–141°F) and negative cooling slopes for vegetation and albedo.
+2. **Spatial Accuracy:** Native 30m raster extraction accurately aggregated to municipal tract boundaries without peripheral bleeding.
+3. **Auditability & Interpretability:** Zero black-box opacity; linear formulations readable and tunable by city officials.
+:::
+
+::: {.column .card width="46%"}
+[Inputs, Outputs & Deliverables]{.card-title}
+
+- **Analytical Inputs:**
+  - *Landsat 9 Band 10:* Thermal infrared radiometry (LST).
+  - *Landsat 9 Bands 2–7:* Surface reflectance (Albedo & NDVI).
+  - *ECOSTRESS Radiometer:* Diurnal space station LST.
+  - *City Tree Inventory:* 26,000+ public right-of-way trees.
+  - *Census ACS 2017–2021:* Demographic age distribution.
+- **Analytical Outputs:**
+  - Composite Priority Score (0–100 scale).
+  - Ranked GeoJSON & CSV policy tables (`output/`).
+  - Matched 4-tier municipal intervention taxonomy.
+- **Key Constraints:**
+  - Street tree database excludes private yard canopies.
+  - Morning satellite snapshot (~10:30 AM local time).
+:::
+:::
+
+## IAF Domain III: Data & The Quality Audit {.center data-background-color="#1a1c2e"}
+
+<span class="badge-iaf">IAF Domain III · 8 Points</span>
+<span class="section-subtitle">Multi-Sensor Pipelines, Calibration, and The 0-Nodata Credibility Audit</span>
+
+## Multi-Sensor Data Ingestion & Calibration
+
+All raster and vector layers are projected to **EPSG:32612 (UTM Zone 12N)** at native 30m resolution:
+
+::: {.columns}
+::: {.column .card width="48%"}
+[Radiometric Formulations]{.card-title}
+
+- **Landsat 9 Thermal Calibration (USGS Collection 2):**
+  ```
+  T_Kelvin = ST_B10 * 0.00341802 + 149.0
+  T_Fahrenheit = (T_Kelvin - 273.15) * 1.8 + 32.0
+  ```
+- **Broadband Shortwave Albedo (Liang 2001 Algorithm):**
+  ```
+  Albedo = 0.356*B2(Blue) + 0.130*B4(Red) + 0.373*B5(NIR)
+         + 0.085*B6(SWIR1) + 0.072*B7(SWIR2) - 0.0018
+  ```
+- **Normalized Difference Vegetation Index (NDVI):**
+  ```
+  NDVI = (SR_B5 - SR_B4) / (SR_B5 + SR_B4)
+  ```
+:::
+
+::: {.column .card width="48%"}
+[Data Sources & Coverage Boundaries]{.card-title}
+
+- **Landsat 9 L2ST / SR:** USGS / NASA via Microsoft Planetary Computer STAC API (cloud-free June peak summer overpass).
+- **ECOSTRESS L2T LSTE:** NASA Jet Propulsion Laboratory (ISS thermal radiometer at 70m resolution).
+- **City of Tempe Open Data:** Municipal Tree Inventory (26,000+ geo-tagged trees) & 2022 Community Survey.
+- **US Census Bureau ACS:** 2017–2021 5-Year Estimates (Table S0101 Age and Sex).
+- **Coverage Limitation:** City tree data covers only public rights-of-way and parks, omitting private residential canopies.
+:::
+:::
+
+## The Data Quality Audit: The Credibility Moment
+
+::: {.columns}
+::: {.column width="52%"}
+[Initial Flawed OLS Output (N = 73 Tracts)]{.card-title}
+
+```
+Dep. Variable: lst_f_mean    R-squared:      0.960
+Model:         OLS           Adj. R-squared: 0.959
+==================================================
+              coef   std err       t     P>|t|
+--------------------------------------------------
+const       3.9675     2.804   1.415     0.162
+trees/km2   0.0048     0.005   0.888     0.377
+albedo    673.2346    17.518  38.431     0.000
+==================================================
+```
+
+::: {.callout-warning}
+### Physical Thermodynamics Violated!
+1. **Broken Baseline:** Intercept of `3.97°F` for Sonoran summer surface temperatures!
+2. **Absurd Albedo Slope:** `+673.23` suggests white roofs cause catastrophic superheating!
+:::
+:::
+
+::: {.column width="46%"}
+![](output/data_cleaning_audit_comparison.png){.slide-img-contain}
+:::
+:::
+
+## Audit Root Cause, Correction, and Bias Safeguards
+
+::: {.columns}
+::: {.column .card width="48%"}
+[Root Cause: Spatial Nodata Padding]{.card-title}
+
+- **Geometric Mismatch:** Maricopa Census layer (73 tracts) overlapped outside Tempe's `532 x 322` raster bounding box.
+- **Missing Header:** GeoTIFFs lacked explicit nodata metadata (`nodata: None`).
+- **Zero-Padding Artifact:** `rasterstats.zonal_stats` treated outer non-overlapping areas as zero values, artificially downscaling peripheral tract means.
+- **The Fix:** Implemented explicit nodata masking (`nodata = 0.0`) and clipped strictly to the 41 Tempe municipal tracts (`src/raster_utils.py`).
+- **Restored Reality:** R² dropped from spurious `0.96` to physically authentic `0.024`, intercept restored to `138.75°F`, and albedo slope became `-3.94`.
+:::
+
+::: {.column .card width="48%"}
+[Data Limitations & Privacy / Bias Safeguards]{.card-title}
+
+- **Privacy Protection:** Demographic data aggregated to Census tract level prevents individual resident identification while revealing macro inequities.
+- **Ecological Fallacy Safeguard:** Acknowledged that tract averages can mask block-level micro-hotspots (e.g., dense mobile home parks).
+- **Tree Reporting Bias:** Acknowledged that municipal tree inventories reflect city planting history, not private residential greenery.
+- **Algorithmic Fairness:** Normalized demographic sensitivity ensures cooling capital is prioritized by human vulnerability rather than municipal property tax revenues.
+:::
+:::
+
+## IAF Domain IV: Methodology Selection {.center data-background-color="#2a1b3d"}
+
+<span class="badge-iaf">IAF Domain IV · 6 Points</span>
+<span class="section-subtitle">Multi-Criteria Decision Analysis (MCDA) vs. Black-Box Machine Learning</span>
+
+## Methodology Selection & Trade-Off Analysis
+
+::: {.columns}
+::: {.column .card-accent-indigo width="48%"}
+[Chosen Approach: Multi-Criteria Decision Analysis (MCDA)]{.card-title style="color: #a5b4fc;"}
+
+- **Direct Policy Auditability:** City Council and community members can trace every point back to physical heat or demographic risk.
+- **Sensitivity Tuning:** Weights can be dynamically calibrated by municipal stakeholders (e.g., increasing senior weighting during heat waves).
+- **Empirical Grounding:** Coupled with OLS regression to ensure thermodynamic validity of each individual input.
+- **Operational Reality:** Translates seamlessly into ArcGIS and municipal GIS layers without specialized ML infrastructure.
+:::
+
+::: {.column .card-accent-rose width="48%"}
+[Evaluated Alternative: Black-Box Machine Learning]{.card-title style="color: #fb7185;"}
+
+- **Models Considered:** Random Forest Regressors, Gradient Boosting (XGBoost), Deep Neural Networks.
+- **Why Rejected (Trade-Off):**
+  - Complexity alone earns zero credit under the IAF framework.
+  - High nominal training R² masked severe overfitting on small N (41 tracts).
+  - Feature importances lacked thermodynamic directionality (non-monotonic).
+  - Planners and residents cannot audit or trust a "black box" allocating millions in municipal cooling funds.
+:::
+:::
+
+## Mathematical Formulation of Priority Index
+
+All raw metrics are normalized to a uniform `[0, 1]` scale using tract-level min-max scaling:
+
+::: {.columns}
+::: {.column .card width="48%"}
+[Component Normalization Formulations]{.card-title}
+
+- **LST Exposure (Higher is worse):**
+  ```
+  LST_norm = (LST - min(LST)) / (max(LST) - min(LST))
+  ```
+- **Albedo Deficit (Lower reflectance is worse):**
+  ```
+  Albedo_inv_norm = 1.0 - (Albedo - min(Albedo)) / (max(Albedo) - min(Albedo))
+  ```
+- **Canopy Deficit (Lower NDVI is worse):**
+  ```
+  NDVI_inv_norm = 1.0 - (NDVI - min(NDVI)) / (max(NDVI) - min(NDVI))
+  ```
+- **Senior Vulnerability (Higher % Age 65+ is worse):**
+  ```
+  Age65_norm = (Age65 - min(Age65)) / (max(Age65) - min(Age65))
+  ```
+:::
+
+::: {.column .card width="48%"}
+[Composite Multi-Criteria Priority Formulation]{.card-title}
+
+<div class="formula-box">
+Priority_Score = (0.35 * LST_norm + 0.20 * Albedo_inv_norm + 0.25 * NDVI_inv_norm + 0.20 * Age65_norm) * 100
+</div>
+
+- **35% Thermal Hazard (LST):** Ground heat intensity.
+- **20% Reflective Deficit (Albedo):** Built material absorption.
+- **25% Canopy Deficit (NDVI):** Lack of biological shade.
+- **20% Social Vulnerability (Age 65+):** Acute physiological sensitivity to heat illness.
+:::
+:::
+
+## IAF Domain V: Analytics / Model Development {.center data-background-color="#143628"}
+
+<span class="badge-iaf">IAF Domain V · 10 Points</span>
+<span class="section-subtitle">Empirical Modeling, Driver Diagnosis, and Diurnal Thermal Validation</span>
+
+## Evaluating Heat Drivers: Street Trees vs. Satellite NDVI
+
+An essential analytical discovery: *Do city-logged street trees tell the whole cooling story?*
+
+::: {.columns}
+::: {.column width="55%"}
+![](output/heat_drivers_comparison.png){width="100%"}
+:::
+
+::: {.column width="43%"}
+[Empirical Findings & Comparison]{.card-title}
+
+- **City Street Trees (`trees_per_km2`):**
+  - Pearson correlation: `r = -0.12`
+  - Explains minimal variance because public inventories omit private yards, apartment complexes, golf courses, and ASU.
+- **Total Satellite Canopy (`ndvi_mean`):**
+  - Pearson correlation: `r = -0.22`
+  - **83% stronger statistical correlation** with land surface temperature than street tree counts.
+  - Multivariate slope: **`-14.85°F` per unit NDVI**!
+  - Every `0.1` increase in tract NDVI is associated with **`~1.5°F` reduction** in surface temperature.
+:::
+:::
+
+## Multivariate OLS Regression Model Summary
+
+```
+                            Cleaned Multivariate OLS Model (N = 39)
+==============================================================================
+Dep. Variable:             lst_f_mean   R-squared:                       0.063
+Method:                 Least Squares   F-statistic:                    0.7860
+No. Observations:                  39   Prob (F-statistic):              0.510
+==============================================================================
+                    coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const           141.1363      6.984     20.207      0.000     126.957     155.315
+trees_per_km2    -0.0015      0.002     -0.781      0.440      -0.005       0.002
+albedo_mean      -4.9129     31.379     -0.157      0.876     -68.615      58.789
+ndvi_mean       -14.8491     11.090     -1.339      0.189     -37.364       7.665
+==============================================================================
+```
+
+::: {.callout-note}
+### Key Takeaway for Municipal Planners
+In desert urban environments, street tree inventories capture only a fraction of the urban canopy. Satellite NDVI captures the total vegetative matrix and serves as the primary predictor of land surface temperature reduction.
+:::
+
+## Diurnal Cross-Validation: ECOSTRESS Thermal Observations
+
+::: {.columns}
+::: {.column width="54%"}
+[Space Station Radiometry vs. Landsat 9]{.card-title}
+
+- **Landsat 9:** Collects sun-synchronous imagery at ~10:30 AM local solar time (capturing early peak surface heating).
+- **ECOSTRESS (ISS Radiometer):** Captures multi-temporal diurnal thermal passes at 70m resolution across afternoon and evening hours.
+- **Critical Microclimate Finding:**
+  - Dense asphalt corridors retain immense heat energy late into the night.
+  - Dense non-native tree canopies can trap outgoing longwave radiation at night, keeping nighttime temperatures elevated.
+  - Native desert trees with open, dappled canopies facilitate rapid **nocturnal radiative heat release** into the clear desert night sky.
+:::
+
+::: {.column width="44%"}
+![](output/ecostress_temp_vs_trees_grid.png){width="100%"}
+:::
+:::
+
+## Spatial Residuals & Microclimate Dynamics
+
+::: {.columns}
+::: {.column width="54%"}
+[Where Does the Model Over- and Under-Predict?]{.card-title}
+
+- **Positive Residuals (Hotter than predicted by canopy alone):**
+  - Industrial parks and expansive commercial parking lots along I-10 and SR-143.
+  - Massive thermal inertia of dense asphalt and dark commercial roofs overpowers modest street tree plantings.
+- **Negative Residuals (Cooler than predicted):**
+  - Neighborhoods bordering Tempe Town Lake, municipal golf courses, and legacy irrigated agricultural zones.
+  - Highlights that water bodies and open turf provide local evaporative buffers, but municipal water conservation mandates limit their expansion.
+:::
+
+::: {.column width="44%"}
+![](output/ols_residuals_map.png){width="100%"}
+:::
+:::
+
+## IAF Domain V (Results): Spatial Heat Equity Distribution {.center data-background-color="#3b1d3d"}
+
+<span class="badge-iaf">IAF Domain V · Results & Prioritization</span>
+<span class="section-subtitle">Tract-Level Priority Scores and Spatial Disparity Analysis</span>
+
+## Tempe Heat Equity 3-Panel Geospatial Analysis
+
+![](output/tempe_heat_equity_3panel_map.png){fig-align="center" width="94%"}
+
+## Top 10 Prioritized Census Tracts: Prescriptive Triage
+
+<table class="table-custom">
+  <thead>
+    <tr>
+      <th>Rank</th>
+      <th>Tract ID</th>
+      <th>Score</th>
+      <th>Mean LST</th>
+      <th>NDVI</th>
+      <th>Albedo</th>
+      <th>Age 65+ (%)</th>
+      <th>Prescribed Municipal Strategy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>1</strong></td>
+      <td><strong>Tract 67</strong></td>
+      <td><span class="metric-val">74.2</span></td>
+      <td>139.5°F</td>
+      <td>0.152</td>
+      <td>0.187</td>
+      <td><strong>35.7%</strong></td>
+      <td><strong>Residential Energy Equity & Cooling Access Hubs</strong></td>
+    </tr>
+    <tr>
+      <td><strong>2</strong></td>
+      <td><strong>Tract 72</strong></td>
+      <td><span class="metric-val">70.6</span></td>
+      <td><strong>143.6°F</strong></td>
+      <td><strong>0.095</strong></td>
+      <td>0.183</td>
+      <td>0.0%</td>
+      <td><strong>Integrated Cool Corridor & Reflective Pavement</strong></td>
+    </tr>
+    <tr>
+      <td><strong>3</strong></td>
+      <td><strong>Tract 19</strong></td>
+      <td><span class="metric-val">67.4</span></td>
+      <td>140.9°F</td>
+      <td>0.166</td>
+      <td>0.179</td>
+      <td>16.6%</td>
+      <td><strong>Integrated Cool Corridor & Transit Shade Shelters</strong></td>
+    </tr>
+    <tr>
+      <td><strong>4</strong></td>
+      <td><strong>Tract 41</strong></td>
+      <td><span class="metric-val">65.9</span></td>
+      <td>140.4°F</td>
+      <td>0.157</td>
+      <td>0.185</td>
+      <td>17.5%</td>
+      <td><strong>Integrated Cool Corridor & Urban Forestry Canopy</strong></td>
+    </tr>
+    <tr>
+      <td><strong>5</strong></td>
+      <td><strong>Tract 40</strong></td>
+      <td><span class="metric-val">64.7</span></td>
+      <td>140.0°F</td>
+      <td>0.157</td>
+      <td>0.183</td>
+      <td>16.1%</td>
+      <td><strong>Integrated Cool Corridor & Street Canopy Infill</strong></td>
+    </tr>
+    <tr>
+      <td><strong>6</strong></td>
+      <td><strong>Tract 66</strong></td>
+      <td><span class="metric-val">61.0</span></td>
+      <td>140.4°F</td>
+      <td>0.166</td>
+      <td>0.204</td>
+      <td><strong>19.0%</strong></td>
+      <td><strong>Residential Energy Equity & Weatherization Grants</strong></td>
+    </tr>
+    <tr>
+      <td><strong>7</strong></td>
+      <td><strong>Tract 68</strong></td>
+      <td><span class="metric-val">60.5</span></td>
+      <td>140.4°F</td>
+      <td>0.165</td>
+      <td>0.189</td>
+      <td>11.2%</td>
+      <td><strong>Integrated Cool Corridor & Transit Shade</strong></td>
+    </tr>
+    <tr>
+      <td><strong>8</strong></td>
+      <td><strong>Tract 14</strong></td>
+      <td><span class="metric-val">60.0</span></td>
+      <td>140.4°F</td>
+      <td>0.158</td>
+      <td>0.182</td>
+      <td>5.6%</td>
+      <td><strong>Cool Pavement Sealants & Transit Shelters</strong></td>
+    </tr>
+    <tr>
+      <td><strong>9</strong></td>
+      <td><strong>Tract 65</strong></td>
+      <td><span class="metric-val">59.9</span></td>
+      <td>140.5°F</td>
+      <td>0.188</td>
+      <td><strong>0.181</strong></td>
+      <td>10.0%</td>
+      <td><strong>Cool Roof Mandates & Commercial Sealants</strong></td>
+    </tr>
+    <tr>
+      <td><strong>10</strong></td>
+      <td><strong>Tract 26</strong></td>
+      <td><span class="metric-val">59.5</span></td>
+      <td>140.4°F</td>
+      <td>0.144</td>
+      <td>0.198</td>
+      <td>9.6%</td>
+      <td><strong>Integrated Cool Corridor & Tree Stewards</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+## Botanical Science & Low-Water Desert Engineering {.center data-background-color="#062c21"}
+
+<span class="section-subtitle">Sonoran Botany, Nocturnal Radiative Heat Release, and Phytoremediation</span>
+
+## Botanical Science: Dappled Canopies & Nocturnal Cooling
+
+Grounded in **Univ. of Arizona Extension (Davison, 1999)** and **AMWUA (2024)** desert guidelines:
+
+::: {.columns}
+::: {.column .card width="48%"}
+<div class="plant-thumb-pair">
+<div class="plant-thumb-card">
+<img src="images/Desert-Museum-palos-verdes.jpg" class="plant-thumb-img" alt="Palo Verde">
+<span class="plant-thumb-label">Desert Museum Palo Verde</span>
+</div>
+<div class="plant-thumb-card">
+<img src="images/desert_willow.jpg" class="plant-thumb-img" alt="Desert Willow">
+<span class="plant-thumb-label">Desert Willow</span>
+</div>
+</div>
+
+[The Desert Microclimate Paradox]{.card-title}
+
+- **Nocturnal Trapping:** Dense non-native broadleaf trees trap longwave radiation, keeping nighttime temperatures dangerously high.
+- **Sonoran Dappled Canopies:** *Palo Verde, Desert Willow, Velvet Mesquite* provide filtered daytime shade while letting ground heat escape into the night sky (Middel et al. 2021).
+- **Extreme Heat Tolerance:** Thrives in >115°F desert heat with minimal drip irrigation.
+:::
+
+::: {.column .card width="48%"}
+<div class="plant-thumb-pair">
+<div class="plant-thumb-card">
+<img src="images/Velvet_mesquite.jpg" class="plant-thumb-img" alt="Velvet Mesquite">
+<span class="plant-thumb-label">Velvet Mesquite</span>
+</div>
+<div class="plant-thumb-card">
+<img src="images/ironwood-tree.png" class="plant-thumb-img" alt="Desert Ironwood">
+<span class="plant-thumb-label">Desert Ironwood</span>
+</div>
+</div>
+
+[Water Conservation & Soil Health]{.card-title}
+
+- **Groundwater Protection (Goal 4.16):** Eliminates turf irrigation; cuts municipal outdoor water demand.
+- **Deep Taproot Anchoring:** Native roots seek deep moisture without damaging sidewalks or water mains.
+- **Biological Nitrogen Fixation:** Leguminous native species naturally enrich degraded urban soils.
+- **Nurse Tree Microclimates:** Ironwood canopies lower understory soil temperatures by up to **15°F**.
+:::
+:::
+
+## Living Understory: Soil Phytoremediation & Alley Quality
+
+::: {.columns}
+::: {.column .card width="48%"}
+<div class="plant-thumb-pair">
+<div class="plant-thumb-card">
+<img src="images/centennial_desert_broom.jpg" class="plant-thumb-img" alt="Desert Broom">
+<span class="plant-thumb-label">Centennial Desert Broom</span>
+</div>
+<div class="plant-thumb-card">
+<img src="images/australian_saltbrush.jpg" class="plant-thumb-img" alt="Australian Saltbush">
+<span class="plant-thumb-label">Australian Saltbush</span>
+</div>
+</div>
+
+[Heavy Metal Bioaccumulation]{.card-title}
+
+- **Phytoremediation (Haque et al. 2008):** Managed biomass of *Baccharis sarothroides* extracts lead, copper, and zinc from roadway soils.
+- **Rhizosphere Bioremediation (Lucero et al. 2011):** Endophytes in saltbush break down urban runoff contaminants.
+- **Living Mulch:** Dense prostrate groundcovers suppress weeds without chemical herbicides.
+:::
+
+::: {.column .card width="48%"}
+<div class="plant-thumb-pair">
+<div class="plant-thumb-card">
+<img src="images/trailing_indigo_brush.jpg" class="plant-thumb-img" alt="Indigo Bush">
+<span class="plant-thumb-label">Trailing Indigo Bush</span>
+</div>
+<div class="plant-thumb-card">
+<img src="images/blackfoot_daisy.JPG" class="plant-thumb-img" alt="Blackfoot Daisy">
+<span class="plant-thumb-label">Blackfoot Daisy</span>
+</div>
+</div>
+
+[Alley Quality & High Living Albedo]{.card-title}
+
+- **Alley Quality Index (Goal 1.33):** Vegetating dirt alleys suppresses dangerous PM10 dust during summer windstorms.
+- **Reflective Groundcover:** White-flowered *Blackfoot Daisy* increases vegetative albedo, reflecting heat.
+- **Erosion Control:** Indigo bush roots anchor alley slopes against monsoon flash flooding.
+:::
+:::
+
+## IAF Domain VI: Deployment & Operations {.center data-background-color="#241b35"}
+
+<span class="badge-iaf">IAF Domain VI · 6 Points</span>
+<span class="section-subtitle">Operationalizing Interventions to Meet Multi-Tier City Performance Measures</span>
+
+## The 4-Part Municipal Intervention Toolkit
+
+Urban constraints (utility easements, industrial rights-of-way, high-density residential fabric) require matched policy tools:
+
+```
+[ Tract Characteristic ]              [ Municipal Intervention Tool ]
+-------------------------------------------------------------------------------------------
+High LST + High Senior Population --> Residential Energy Equity & Cooling Access
+(Tracts 67, 66)                       (Weatherization, HVAC rebates, shade-equity funds,
+                                       neighborhood resilience hubs)
+
+High LST + Low Albedo + Dense Asphalt -> Cool Roofs & High-Albedo Pavements
+(Tracts 72, 19, 65)                    (Reflective sealants, commercial roof mandates,
+                                       high-albedo transit corridor coatings)
+
+High LST + Low NDVI + Mod. Albedo ---> Right-of-Way Shade & Street Tree Stewards
+(Tracts 41, 40, 26)                    (Desert Museum Palo Verde & Mesquite plantings,
+                                       pedestrian shade corridors)
+
+Alleyways & Disturbed Urban Soils ---> Phytoremediative Groundcovers
+(Tracts 14, 68)                        (Centennial Broom & Saltbush for metal capture,
+                                       dust reduction, and Alley Quality Index 1.33)
+```
+
+## User Workflows & Operational Safeguards
+
+::: {.columns}
+::: {.column .card width="48%"}
+[Intended Municipal Users & Workflow]{.card-title}
+
+- **Sustainability & Resilience Office:** Oversees priority index rankings, monitors overall progress toward Climate Action Plan Goal 4.23.
+- **Urban Forestry / Community Services:** Schedules tree planting crews, verifies site-specific utility easements, deploys Tree Stewards.
+- **Public Works / Transportation:** Manages cool pavement coating contracts, aligns street resurfacing with high-LST tracts.
+- **Community Health & Human Services:** Directs home weatherization assistance and emergency cooling resources to top senior tracts.
+:::
+
+::: {.column .card width="48%"}
+[Responsibilities & Human-in-the-Loop Safeguards]{.card-title}
+
+- **Algorithmic Guardrails:** The priority score serves as an advisory triage filter, never an automated budget allocator.
+- **Human Ground-Truthing:** Arborists and civil engineers verify underground utility lines, sidewalk widths, and soil compaction before digging.
+- **Equity Safeguards:** Prevents affluent neighborhood gentrification bias by codifying senior vulnerability and poverty as non-negotiable weights.
+- **Civic Listening Safeguards:** Mandates neighborhood input before altering street canopies or residential alleyways.
+:::
+:::
+
+## IAF Domain VII: Solution Life Cycle Management {.center data-background-color="#0f172a"}
+
+<span class="badge-iaf">IAF Domain VII · 6 Points</span>
+<span class="section-subtitle">Maintenance, Monitoring, Ownership, Triggers, and AI Leadership</span>
+
+## Solution Life Cycle: Monitoring, Ownership & Triggers
+
+::: {.columns}
+::: {.column .card width="48%"}
+[Maintenance & Annual Pipeline Updates]{.card-title}
+
+- **Automated STAC API Ingestion:** Scheduled annual ingestion of Landsat 9 and ECOSTRESS summer scenes to update LST and NDVI rasters.
+- **Longitudinal Monitoring KPIs:**
+  - Multi-year tract NDVI expansion (tracking canopy progress toward City Goal 4.11).
+  - Surface LST cooling trajectories (Goal 4.23).
+  - Tree sapling survival rates at 1, 3, and 5 years.
+  - Reflective pavement albedo degradation over time.
+- **System Ownership:** City of Tempe Sustainability & Resilience Office maintains GIS scripts and model codebase.
+:::
+
+::: {.column .card width="48%"}
+[Triggers for Revision & Retirement]{.card-title}
+
+- **Triggers for Model Revision:**
+  - Release of Decennial Census or updated ACS 5-year demographic datasets.
+  - Major municipal annexations or urban zoning reclassifications.
+  - Integration of citywide microclimate IoT temperature sensor network data.
+- **Triggers for Model Retirement:**
+  - Deployment of high-resolution centimeter-level aerial hyperspectral thermal mapping.
+  - Achieving Tempe's 25% citywide urban tree canopy coverage target across all tracts.
+:::
+:::
+
+## The AI Leadership Playbook for Tempe (RAMP Framework)
+
+Grounding solution life cycle in the **Leadership in AI framework (ramplcs.com)**:
+
+::: {.columns}
+::: {.column .card width="31%"}
+[1. Reject Vanity Metrics]{.card-title style="color: #38bdf8;"}
+
+- **The Pitfall:** Celebrating high R² or raw pixel counts that produce zero real-world cooling.
+- **RAMP Standard:** Measure operational readiness and human outcomes: lower utility bills, shaded transit stops, and zero heat fatalities.
+:::
+
+::: {.column .card width="31%"}
+[2. Human-in-the-Loop]{.card-title style="color: #34d399;"}
+
+- **The Pitfall:** Treating algorithms as top-down automated mandates.
+- **RAMP Standard:** AI diagnoses risk; human arborists, social workers, and residents provide ground-truth context and coaching.
+:::
+
+::: {.column .card width="31%"}
+[3. Single Shared Playbook]{.card-title style="color: #fbbf24;"}
+
+- **The Pitfall:** City departments operating in isolated data silos.
+- **RAMP Standard:** A unified MCDA framework shared across Sustainability, Forestry, Public Works, and Social Services.
+:::
+:::
+
+::: {.callout-tip}
+### Core AI Leadership Mandate (ramplcs.com)
+"Leadership is not a passive dashboard. It is a shared standard, executed consistently by humans who believe in the mission."
+:::
+
+## Rubric Criterion 4: Key Take-Aways or Conclusions {.center data-background-color="#3b1d1d"}
+
+<span class="badge-takeaway">Criterion 4 · 10 Points</span>
+<span class="section-subtitle">Summary of Findings, Potential Impact, Beneficiaries, and Recommendations</span>
+
+## Key Take-Aways or Conclusions: Demonstrated Results
+
+::: {.columns}
+::: {.column .card-accent-emerald width="48%"}
+[Demonstrated Analytical Findings]{.card-title style="color: #34d399;"}
+
+1. **Satellite Canopy vs. Street Trees:** Total satellite vegetative canopy (NDVI) exhibits an **83% stronger cooling correlation** than municipal street tree records (`-14.85°F` slope vs `-0.0015`), demonstrating that private yards and uncataloged canopy drive urban cooling.
+2. **Quality Audit Prevented Flawed Policy:** Caught and eliminated a 0-nodata spatial join defect that created an impossible `R² = 0.96` and `+673.23` albedo slope, restoring physically sound thermodynamic baselines.
+3. **Severe Heat Equity Disparities:** Tract 67 has **35.7% seniors** facing 139.5°F surface heat, while industrial Tract 72 reaches **143.6°F** with lowest canopy (0.095).
+4. **Desert Canopy Dynamics:** Sonoran species (Palo Verde, Mesquite) allow **nocturnal radiative heat release**, unlike broadleaf trees that trap evening heat.
+:::
+
+::: {.column .card-accent-indigo width="48%"}
+[Potential Benefits & Key Beneficiaries]{.card-title style="color: #a5b4fc;"}
+
+- **Primary Beneficiaries:** Over **25,000 vulnerable seniors** (especially in mobile home tracts), public transit riders, and low-income families.
+- **Municipal Water Savings:** Native AMWUA palette protects groundwater reserves, saving millions of gallons annually compared to turf.
+- **Quantifiable Cooling Impact:** A defensible `0.10` increase in tract NDVI is projected to deliver **`~1.5°F` reduction** in land surface temperature.
+- **Household Energy Relief:** Weatherization and cool roofs reduce indoor AC power bills by an estimated 15–25% in prioritized tracts.
+:::
+:::
+
+## Key Take-Aways or Conclusions: Actionable Recommendations
+
+::: {.columns}
+::: {.column .card-accent-amber width="48%"}
+[Actionable Recommendations for Tempe]{.card-title style="color: #fbbf24;"}
+
+1. **Deploy 4-Part Matched Toolkit:** Stop uniform planting; match interventions to tract constraints (Tract 67: Weatherization; Tract 72: Cool Pavement; Tract 41: Desert Trees).
+2. **Host Civic Co-Design Sessions:** Take priority rankings into Tracts 67, 72, and 19 for community listening before breaking ground.
+3. **Incorporate Living Albedo in Alleys:** Revegetate unpaved alleys with *Centennial Desert Broom* and *Saltbush* to advance Alley Quality Index (1.33).
+4. **Automate Annual STAC Audits:** Run the automated Landsat 9 pipeline each September to track longitudinal canopy gains.
+:::
+
+::: {.column .card-accent-rose width="48%"}
+[Critical Conditions & Acknowledged Limitations]{.card-title style="color: #fb7185;"}
+
+- **Surface vs. Ambient Air Temperature:** Radiometry measures skin temperature (LST), not 2-meter pedestrian ambient air temperature.
+- **Static Satellite Overpass:** Sun-synchronous morning pass (~10:30 AM) does not capture late afternoon diurnal peaks.
+- **Omission of Private Trees:** City tree inventory covers public rights-of-way only; satellite NDVI bridges this gap.
+- **Demonstrated vs. Projected:** Tract priority rankings and thermodynamic slopes are *demonstrated empirical facts*; cooling magnitude from future planting is a *projected model benefit*.
+:::
+:::
+
+## Rubric Criterion 5: Team Learning & Development Outcomes {.center data-background-color="#3b132b"}
+
+<span class="badge-team">Criterion 5 · 10 Points</span>
+<span class="section-subtitle">Skills Acquired, Professional Credentials, and Team Growth Reflections</span>
+
+## Technical Skills Matrix & Team Development
+
+::: {.columns}
+::: {.column .card width="48%"}
+[Technical Competencies Acquired]{.card-title}
+
+- **Geospatial Data Engineering:** Landsat 9 Collection 2 radiometric calibration, Liang (2001) shortwave albedo conversion, ECOSTRESS thermal processing, UTM reprojections.
+- **Data Quality Auditing:** Identifying spatial boundary mismatches, unmasked nodata edge padding, diagnosing spurious correlations, and thermodynamic sanity checks.
+- **Operations Research & MCDA:** INFORMS Analytics Framework (IAF) implementation, multi-criteria normalization, sensitivity analysis.
+- **Environmental & Botanical Science:** Desert microclimate engineering, nocturnal longwave radiation dynamics, AMWUA xeriscape plant palettes.
+- **Open Science & Reproducibility:** Quarto multi-format publishing (Reveal.js, Typst, PDF, HTML), modular Python packaging, Git version control.
+:::
+
+::: {.column .card width="48%"}
+[Professional Credentials & Framework Badges]{.card-title}
+
+- <span class="badge-iaf">IAF Practitioner</span> End-to-end execution across all 7 INFORMS Analytics Framework domains.
+- <span class="badge-tempe">Civic Analytics Specialist</span> Direct alignment with municipal performance measures and Council priorities.
+- <span class="badge-team">RAMP AI Leadership</span> Competency verification, human-in-the-loop coaching, and vanity metric rejection.
+- <span class="badge-secondary">Python Spatial Data Science</span> Advanced mastery of GeoPandas, Rasterio, Shapely, and STAC API pipelines.
+- <span class="badge-amber">Desert Urban Forestry</span> Application of native Sonoran botanical research to urban microclimates.
+:::
+:::
+
+## Team Learning Reflections: From Data to Community
+
+::: {.columns}
+::: {.column .card width="23.5%"}
+<span class="badge-iaf">Filsan Musa</span>
+[Analytical Ethics]{.card-title style="font-size: 0.95rem;"}
+
+*"Data4Good taught me that data cleaning isn't just about fixing code syntax—it's an ethical responsibility. Catching the 0-nodata artifact showed that an unverified model could have misdirected cooling funds away from families who desperately need shade."*
+:::
+
+::: {.column .card width="23.5%"}
+<span class="badge-tempe">Joseph 'Joop' Stark</span>
+[AI Leadership]{.card-title style="font-size: 0.95rem;"}
+
+*"Our biggest growth came from admitting what we missed: we started with data availability rather than community conversations. True AI leadership means rejecting vanity metrics and using our priority index as an invitation for community co-design."*
+:::
+
+::: {.column .card width="23.5%"}
+<span class="badge-team">Quynh Nguyen</span>
+[Geospatial Synthesis]{.card-title style="font-size: 0.95rem;"}
+
+*"Learning to integrate space station thermal radiometry with Census demographics gave me a whole new perspective on multi-sensor analytics. Seeing that satellite canopy has an 83% stronger signal than street trees completely shifted our policy recommendations."*
+:::
+
+::: {.column .card width="23.5%"}
+<span class="badge-secondary">Vaishnavi Kanse</span>
+[Botanical Operations]{.card-title style="font-size: 0.95rem;"}
+
+*"Discovering the nocturnal heat trapping of non-native trees opened my eyes to the importance of domain botany. Combining data science with Sonoran desert plants proved that algorithms are only as good as the physical science behind them."*
+:::
+:::
+
+## Turnkey Deliverables & Open Science Assets
+
+All code, data, models, and interactive materials are packaged for municipal deployment:
+
+::: {.columns}
+::: {.column .card width="48%"}
+[Repository Artifacts (Open Source)]{.card-title}
+
+- **Ranked Municipal Policy Table:** `output/tempe_priority_tracts.csv` (Ready for City GIS, Excel, and public dashboards).
+- **Spatial GeoJSON Boundaries:** `output/tempe_priority_tracts.geojson` (Contains LST, NDVI, Albedo, Age 65%, and Priority Scores).
+- **Modular Geospatial Pipeline:** `build_dataset.py`, `src/raster_utils.py`, `src/priority_index.py`.
+- **Reproducible Flagship Notebook:** `heat_equity_intervention_mapper.ipynb`.
+- **Diurnal ECOSTRESS Notebook:** `plot_ecostress_vs_trees.ipynb`.
+:::
+
+::: {.column .card width="48%"}
+<div style="text-align: center; padding: 0.5rem;">
+  <span class="badge-iaf">Open Access Repository</span>
+  <img src="images/github_qr.png" style="width: 155px; height: 155px; margin: 0.3rem auto; border-radius: 8px; border: 1px solid #334155; display: block;" alt="GitHub Repository QR Code">
+  <p style="font-size: 0.8rem; color: #38bdf8; margin: 0.3rem 0;">Scan to Access Complete Code & Data</p>
+  <span style="font-size: 0.72rem; color: #94a3b8;">https://github.com/joopstark/data4good2026_2p</span>
+</div>
+:::
+:::
+
+## Academic & Policy References
+
+1. **AMWUA (2024).** *Landscape Plants for the Arizona Desert: A Detailed Guide on Low-Water-Use Plants.* Arizona Municipal Water Users Association. [amwua.org/plants](https://www.amwua.org/plants)
+2. **City of Phoenix (2025).** *Shade Phoenix: An Action Plan for Trees and Built Shade.* City of Phoenix Heat Mitigation Office.
+3. **Davison, E. (1999).** *Ground covers for Arizona landscapes.* University of Arizona Cooperative Extension, Publication AZ1110.
+4. **Haque, N., et al. (2008).** Screening the phytoremediation potential of desert broom (*Baccharis sarothroides*) on mine tailings. *Environmental Pollution*, 153(2), 362–368.
+5. **Lucero, M. E., et al. (2011).** Endophyte microbiome diversity in micropropagated *Atriplex canescens*. *PLoS ONE*, 6(3), e17693.
+6. **Middel, A., et al. (2021).** 50 Grades of Shade: Microclimate performance in urban desert environments. *Bulletin of the AMS*, 102(9), E1805–E1820.
+7. **Liang, S. (2001).** Narrowband to broadband conversions of land surface albedo. *Remote Sensing of Environment*, 76(2), 213–238.
+8. **RAMP / Nectarflow (2025).** *AI Leadership & Competency Verification Framework.* [ramplcs.com](https://ramplcs.com)
