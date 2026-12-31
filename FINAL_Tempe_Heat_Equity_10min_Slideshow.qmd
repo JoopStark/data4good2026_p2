@@ -1,6 +1,6 @@
 ---
 title: "Tempe Urban Heat Equity & Resilient Cooling Decision-Support Framework"
-subtitle: "INFORMS Analytics Framework & Municipal Climate Action"
+subtitle: "University of Colorado Boulder"
 author: "Filsan Musa · Joseph 'Joop' Stark · Quynh Nguyen · Vaishnavi Anish Kanse"
 institute: "Data4Good 2026 · In Collaboration with City of Tempe Sustainability & Resilience Office"
 date: "December 2026"
