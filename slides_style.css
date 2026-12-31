@@ -283,6 +283,20 @@
   margin-bottom: 0.35rem;
 }
 
+.badge-amber {
+  background: #78350f;
+  color: #fde68a;
+  border: 1px solid #f59e0b;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: inline-block;
+  margin-bottom: 0.35rem;
+}
+
 .badge-status-done {
   background: rgba(16, 185, 129, 0.2);
   color: #34d399;
@@ -315,5 +329,19 @@
   font-size: 0.82rem;
   color: #e2e8f0;
   margin: 0.4rem 0;
+}
+
+.badge-time {
+  background: rgba(14, 165, 233, 0.2);
+  color: #38bdf8;
+  border: 1px solid #0284c7;
+  padding: 0.18rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  display: inline-block;
+  margin-bottom: 0.35rem;
+  float: right;
 }
 

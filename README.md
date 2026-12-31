@@ -100,8 +100,10 @@ Instead of a generic "plant more trees everywhere" recommendation, each priority
 ## 5. Final Decision-Support Deliverables
 
 The final submission deliverables directly meet all criteria of the Data4Good 2026 100-point rubric and the INFORMS Analytics Framework (IAF):
-- **[`FINAL_Tempe_Heat_Equity_Slideshow.html`](FINAL_Tempe_Heat_Equity_Slideshow.html):** Comprehensive 41-slide interactive Reveal.js presentation covering all 7 IAF domains, City of Tempe strategic alignment (Goal 4.23), empirical findings (NDVI vs. street trees), data cleaning audit, Sonoran botanical interventions, RAMP AI leadership, key take-aways, and team learning reflections.
-- **[`FINAL_Tempe_Heat_Equity_Slideshow.qmd`](FINAL_Tempe_Heat_Equity_Slideshow.qmd):** Quarto source file for the final slideshow presentation.
+- **[`FINAL_Tempe_Heat_Equity_10min_Slideshow.html`](FINAL_Tempe_Heat_Equity_10min_Slideshow.html):** Dedicated 12-slide, 10-minute abridged executive presentation with integrated slide-by-slide speaker notes, pacing milestones (0:00–10:00), IAF domains I–VII crosswalk, data cleaning audit, empirical findings, Sonoran botanical interventions, and RAMP AI leadership.
+- **[`FINAL_Tempe_Heat_Equity_10min_Slideshow.qmd`](FINAL_Tempe_Heat_Equity_10min_Slideshow.qmd):** Quarto source file for the 10-minute abridged slideshow.
+- **[`FINAL_Tempe_Heat_Equity_Slideshow.html`](FINAL_Tempe_Heat_Equity_Slideshow.html):** Comprehensive 41-slide interactive Reveal.js master presentation covering all 7 IAF domains, City of Tempe strategic alignment (Goal 4.23), empirical findings (NDVI vs. street trees), data cleaning audit, Sonoran botanical interventions, RAMP AI leadership, key take-aways, and team learning reflections.
+- **[`FINAL_Tempe_Heat_Equity_Slideshow.qmd`](FINAL_Tempe_Heat_Equity_Slideshow.qmd):** Quarto source file for the comprehensive slideshow master.
 - **[`FINAL_Tempe_Heat_Equity_Infographic.html`](FINAL_Tempe_Heat_Equity_Infographic.html):** Self-contained, responsive research infographic poster with full rubric crosswalk, interactive maps, and plant palettes.
 - **[`FINAL_Tempe_Heat_Equity_Infographic.pdf`](FINAL_Tempe_Heat_Equity_Infographic.pdf):** High-resolution, publication-ready PDF poster formatted for conference printing.
 - **[`FINAL_Tempe_Heat_Equity_Infographic.qmd`](FINAL_Tempe_Heat_Equity_Infographic.qmd):** Quarto source file for the infographic poster.
@@ -115,19 +117,21 @@ The final submission deliverables directly meet all criteria of the Data4Good 20
 
 ```
 data4good2026_2p/
-├── FINAL_Tempe_Heat_Equity_Slideshow.html    # Standalone Reveal.js final presentation (Rubric & IAF aligned)
-├── FINAL_Tempe_Heat_Equity_Slideshow.qmd     # Quarto source for final slideshow
-├── FINAL_Tempe_Heat_Equity_Infographic.html  # Standalone interactive final infographic poster
-├── FINAL_Tempe_Heat_Equity_Infographic.pdf   # Publication-ready PDF final poster
-├── FINAL_Tempe_Heat_Equity_Infographic.qmd   # Quarto source for final poster
-├── FINAL_Tempe_Heat_Equity_Infographic.typ   # Typst source for final poster
-├── heat_equity_intervention_mapper.ipynb     # Flagship report notebook with pre-rendered results
-├── plot_ecostress_vs_trees.ipynb             # Multi-sensor diurnal ECOSTRESS validation notebook
-├── build_dataset.py                          # Master dataset extraction & zonal stats pipeline
-├── slides_style.css                          # Stylesheet for Reveal.js presentation
-├── poster_style.css                          # Stylesheet for infographic poster
-├── requirements.txt                          # Project dependencies
-├── README.md                                 # Portfolio narrative & documentation
+├── FINAL_Tempe_Heat_Equity_10min_Slideshow.html # Standalone 10-minute abridged presentation (with speaker notes)
+├── FINAL_Tempe_Heat_Equity_10min_Slideshow.qmd  # Quarto source for 10-minute presentation
+├── FINAL_Tempe_Heat_Equity_Slideshow.html       # Standalone 41-slide master presentation
+├── FINAL_Tempe_Heat_Equity_Slideshow.qmd        # Quarto source for master presentation
+├── FINAL_Tempe_Heat_Equity_Infographic.html     # Standalone interactive final infographic poster
+├── FINAL_Tempe_Heat_Equity_Infographic.pdf      # Publication-ready PDF final poster
+├── FINAL_Tempe_Heat_Equity_Infographic.qmd      # Quarto source for final poster
+├── FINAL_Tempe_Heat_Equity_Infographic.typ      # Typst source for final poster
+├── heat_equity_intervention_mapper.ipynb        # Flagship report notebook with pre-rendered results
+├── plot_ecostress_vs_trees.ipynb                # Multi-sensor diurnal ECOSTRESS validation notebook
+├── build_dataset.py                             # Master dataset extraction & zonal stats pipeline
+├── slides_style.css                             # Stylesheet for Reveal.js presentations
+├── poster_style.css                             # Stylesheet for infographic poster
+├── requirements.txt                             # Project dependencies
+├── README.md                                    # Portfolio narrative & documentation
 ├── images/                                   # Curated botanical photos & QR assets
 ├── data/
 │   ├── Age_and_Sex_-_ACS_2017-2021_-_Tempe_Tracts.geojson  # Census ACS demographics
@@ -193,7 +197,10 @@ jupyter notebook heat_equity_intervention_mapper.ipynb
 
 ### 5. Render Final Quarto Deliverables
 ```bash
-# Render the final interactive slideshow (Reveal.js)
+# Render the 10-minute abridged slideshow (Reveal.js)
+quarto render FINAL_Tempe_Heat_Equity_10min_Slideshow.qmd
+
+# Render the comprehensive 41-slide master slideshow (Reveal.js)
 quarto render FINAL_Tempe_Heat_Equity_Slideshow.qmd
 
 # Render the final infographic poster (HTML)
