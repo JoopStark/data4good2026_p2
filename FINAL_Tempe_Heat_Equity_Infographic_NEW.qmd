@@ -163,7 +163,7 @@ LST = 141.14 - 0.0015*(trees/km²) - 4.91*(albedo) - 14.85*(NDVI)   [R² = 0.063
 ::: {.info-card}
 <div class="card-header-row">
 <span class="info-card-title">Spatial Risk Distribution & Priority Rankings</span>
-<span class="badge-iaf">IAF Domain V · Results</span>
+<span class="badge-iaf">IAF Domain V</span>
 </div>
 
 ![](output/tempe_heat_equity_3panel_map.png){.poster-img fig-alt="Tempe Heat Equity 3-Panel Map"}
