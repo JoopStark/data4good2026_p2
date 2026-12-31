@@ -21,10 +21,10 @@ format:
     embed-resources: true
     show-notes: false
     title-slide-attributes:
-      data-background-color: "#000000"
+      data-background-color: "#0a1120"
 ---
 
-## Executive Overview & Rubric Crosswalk {.center data-background-color="#000000"}
+## Executive Overview & Rubric Crosswalk {.center data-background-color="#0a1120"}
 
 <span class="badge-iaf">Data4Good 2026 · 10-Minute Executive Presentation</span>
 
@@ -138,7 +138,7 @@ format:
 - In 10 minutes, we will walk through all seven INFORMS Analytics Framework domains, showing how we diagnosed heat drivers across Tempe's 41 tracts, audited spatial anomalies, and developed a matched cooling intervention toolkit for city planners.
 :::
 
-## The Tempe Urban Heat Crisis & Strategic Alignment {.center data-background-color="#000000"}
+## The Tempe Urban Heat Crisis & Strategic Alignment {.center data-background-color="#0a1120"}
 
 <span class="badge-iaf">IAF Domain I · Business Problem Framing</span>
 <span class="badge-amber">Criterion 2 · Tempe Council Priority</span>
@@ -173,7 +173,7 @@ format:
 - Our goal is to transform high-level satellite data into precision municipal interventions.
 :::
 
-## Focusing the Heat Index: Stakeholders, Scope, & Decisions {.center data-background-color="#000000"}
+## Focusing the Heat Index: Stakeholders, Scope, & Decisions {.center data-background-color="#0a1120"}
 
 <span class="badge-iaf">IAF Domain I · Business Problem Framing</span>
 
@@ -210,7 +210,7 @@ format:
 - Our priority index is therefore designed not as a top-down mandate, but as a roadmap for community listening sessions and co-design.
 :::
 
-## Analytics Problem Framing & Operational Scope {.center data-background-color="#000000"}
+## Analytics Problem Framing & Operational Scope {.center data-background-color="#0a1120"}
 
 <span class="badge-iaf">IAF Domain II · Analytics Problem Framing</span>
 
@@ -255,7 +255,7 @@ format:
 - Notice our scope distinction: the analytical pipeline and audit are completed; ground deployment and civic co-design are proposed next steps.
 :::
 
-## The Data Quality Audit: The Credibility Moment {.center data-background-color="#000000"}
+## The Data Quality Audit: The Credibility Moment {.center data-background-color="#0a1120"}
 
 <span class="badge-iaf">IAF Domain III · Data & Quality Audit</span>
 
@@ -300,7 +300,7 @@ albedo    673.2346    17.518  38.431     0.000
 - We added explicit nodata masking in raster_utils.py and clipped strictly to Tempe's 41 tracts. That restored the intercept to a physically accurate 138.8°F and albedo slope to -3.94°F. Catching this bug prevented multi-million dollar policy errors.
 :::
 
-## Methodology Selection: MCDA vs. Black-Box ML {.center data-background-color="#000000"}
+## Methodology Selection: MCDA vs. Black-Box ML {.center data-background-color="#0a1120"}
 
 <span class="badge-iaf">IAF Domain IV · Methodology Selection</span>
 
@@ -315,7 +315,7 @@ albedo    673.2346    17.518  38.431     0.000
 :::
 
 ::: {.column .card-accent-indigo width="32%"}
-[Trade-Off: Why ML Was Rejected]{.card-title style="color: #a5b4fc;"}
+[Trade-Off: Why Black-Box ML Was Rejected]{.card-title style="color: #a5b4fc;"}
 
 - **Algorithms Evaluated:** Random Forest Regressors, Gradient Boosting (XGBoost), Neural Networks.
 - **Overfitting Risk:** With N = 41 tracts, complex models fit random noise rather than thermodynamic reality.
@@ -345,7 +345,7 @@ Priority = (0.35 * LST_norm + 0.20 * Albedo_inv + 0.25 * NDVI_inv + 0.20 * Age65
 - The formula balances 35% thermal hazard, 20% albedo deficit, 25% canopy deficit, and 20% senior demographic vulnerability. City planners can inspect and tune every single parameter.
 :::
 
-## Empirical Discovery: Street Trees vs. Satellite Canopy {.center data-background-color="#000000"}
+## Empirical Discovery: Street Trees vs. Satellite Canopy {.center data-background-color="#0a1120"}
 
 <span class="badge-iaf">IAF Domain V · Model Development & Analytics</span>
 
@@ -377,7 +377,7 @@ Priority = (0.35 * LST_norm + 0.20 * Albedo_inv + 0.25 * NDVI_inv + 0.20 * Age65
 - In our multivariate regression, the slope for NDVI is -14.85°F. That means a defensible 0.10 increase in tract NDVI lowers surface temperature by approximately 1.5°F.
 :::
 
-## Geospatial Prioritization & Top Triage Tracts {.center data-background-color="#000000"}
+## Geospatial Prioritization & Top Triage Tracts {.center data-background-color="#0a1120"}
 
 <span class="badge-iaf">IAF Domain V · Model Development & Analytics</span>
 
@@ -472,7 +472,7 @@ Priority = (0.35 * LST_norm + 0.20 * Albedo_inv + 0.25 * NDVI_inv + 0.20 * Age65
   - Tract 19 ranks #3, an arterial route requiring transit shade shelters for commuters.
 :::
 
-## Sonoran Botany & Low-Water Desert Engineering {.center data-background-color="#000000"}
+## Sonoran Botany & Low-Water Desert Engineering {.center data-background-color="#0a1120"}
 
 <span class="badge-iaf">IAF Domain VI · Model Deployment</span>
 
@@ -524,7 +524,7 @@ Priority = (0.35 * LST_norm + 0.20 * Albedo_inv + 0.25 * NDVI_inv + 0.20 * Age65
 - In unpaved alleys, we recommend Centennial Desert Broom and Blackfoot Daisy to remediate heavy metals and suppress PM10 dust storms, supporting Tempe's Alley Quality Index.
 :::
 
-## 4-Part Municipal Intervention Toolkit & Governance {.center data-background-color="#000000"}
+## 4-Part Municipal Intervention Toolkit & Governance {.center data-background-color="#0a1120"}
 
 <span class="badge-iaf">IAF Domains VII · Life Cylce Management</span>
 
@@ -573,7 +573,7 @@ Priority = (0.35 * LST_norm + 0.20 * Albedo_inv + 0.25 * NDVI_inv + 0.20 * Age65
 - We ground this in the RAMP AI Leadership framework from ramplcs.com: reject vanity metrics, keep humans in the loop, and use a single shared playbook across all municipal departments.
 :::
 
-## Key Take-Aways, Impact & Recommendations {.center data-background-color="#000000"}
+## Key Take-Aways, Impact & Recommendations {.center data-background-color="#0a1120"}
 
 <span class="badge-amber">Criterion 4 · Key Take-Aways & Potential Impact</span>
 
@@ -614,7 +614,7 @@ Priority = (0.35 * LST_norm + 0.20 * Albedo_inv + 0.25 * NDVI_inv + 0.20 * Age65
 - We acknowledge our key limitation: spaceborne radiometry measures surface skin temperature rather than 2-meter air temperature.
 :::
 
-## Team Learning, Development & Open Science {.center data-background-color="#000000"}
+## Team Learning, Development & Open Science {.center data-background-color="#0a1120"}
 
 <span class="badge-amber">Criterion 5 · Team Learning & Development </span>
 
@@ -650,3 +650,16 @@ Priority = (0.35 * LST_norm + 0.20 * Albedo_inv + 0.25 * NDVI_inv + 0.20 * Age65
 - All code, datasets, GeoJSON files, and reproducible notebooks are fully open-source and ready for immediate municipal deployment.
 - Thank you to the City of Tempe, INFORMS, and Data4Good 2026. We are excited to answer your questions.
 :::
+
+## Academic & Policy References {data-background-color="#0a1120"}
+
+1. **AMWUA (2024).** *Landscape Plants for the Arizona Desert: A Detailed Guide on Low-Water-Use Plants.* Arizona Municipal Water Users Association. [amwua.org/plants](https://www.amwua.org/plants)
+2. **City of Phoenix (2025).** *Shade Phoenix: An Action Plan for Trees and Built Shade.* City of Phoenix Heat Mitigation Office.
+3. **Davison, E. (1999).** *Ground covers for Arizona landscapes.* University of Arizona Cooperative Extension, Publication AZ1110.
+4. **Haque, N., et al. (2008).** Screening the phytoremediation potential of desert broom (*Baccharis sarothroides*) on mine tailings. *Environmental Pollution*, 153(2), 362–368.
+5. **Lucero, M. E., et al. (2011).** Endophyte microbiome diversity in micropropagated *Atriplex canescens*. *PLoS ONE*, 6(3), e17693.
+6. **Middel, A., et al. (2021).** 50 Grades of Shade: Microclimate performance in urban desert environments. *Bulletin of the AMS*, 102(9), E1805–E1820.
+7. **Liang, S. (2001).** Narrowband to broadband conversions of land surface albedo. *Remote Sensing of Environment*, 76(2), 213–238.
+8. **RAMP / Nectarflow (2025).** *AI Leadership & Competency Verification Framework.* [ramplcs.com](https://ramplcs.com)
+
+## Thank You {.center data-background-color="#0a1120"}
