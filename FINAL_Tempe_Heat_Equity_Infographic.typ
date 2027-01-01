@@ -78,7 +78,7 @@
       [
         #text(size: 13pt, weight: "bold", fill: rgb("#38bdf8"))[Filsan Musa · Joseph 'Joop' Stark · Quynh Nguyen · Vaishnavi Anish Kanse] \
         #v(4pt)
-        #text(size: 11pt, fill: rgb("#cbd5e1"))[Data4Good 2026 · In Collaboration with City of Tempe Sustainability & Resilience Office]
+        #text(size: 11pt, fill: rgb("#cbd5e1"))[University of Colorado Boulder · Data4Good 2026 · In Collaboration with City of Tempe Sustainability & Resilience Office]
       ],
       [
         #block(
@@ -127,7 +127,7 @@
 
   #v(10pt)
 
-  #card(title: "City of Tempe Strategic Alignment", badge: "Strategic Priority · 15 Pts", badge-color: rgb("#064e3b"), badge-text-color: rgb("#a7f3d0"), stroke-color: rgb("#10b981"))[
+  #card(title: "City of Tempe Strategic Alignment", badge: "Strategic Priority", badge-color: rgb("#064e3b"), badge-text-color: rgb("#a7f3d0"), stroke-color: rgb("#10b981"))[
     *Official City Council Priority:* _Sustainable Growth and Development_
 
     - *Primary Performance Measure 4.23 (Urban Cooling):* Directly operationalizes the NASA/ASU Heat Vulnerability Index (HVI) by coupling satellite heat exposure with demographic vulnerability.
@@ -209,7 +209,7 @@
 
   #v(10pt)
 
-  #card(title: "Spatial Risk Distribution & Priority Rankings", badge: "IAF Domain V · Results", badge-color: rgb("#312e81"), badge-text-color: rgb("#c7d2fe"))[
+  #card(title: "Spatial Risk Distribution & Priority Rankings", badge: "IAF Domain V", badge-color: rgb("#312e81"), badge-text-color: rgb("#c7d2fe"))[
     #image("output/tempe_heat_equity_3panel_map.png", width: 100%)
     #v(4pt)
 
@@ -287,7 +287,7 @@
 
   #v(10pt)
 
-  #card(title: "Key Take-Aways & Projected Impact", badge: "Impact · 10 Pts", badge-color: rgb("#78350f"), badge-text-color: rgb("#fde68a"), stroke-color: rgb("#f59e0b"))[
+  #card(title: "Key Take-Aways & Projected Impact", badge: "Impact", badge-color: rgb("#78350f"), badge-text-color: rgb("#fde68a"), stroke-color: rgb("#f59e0b"))[
     - *Demonstrated Result:* Disproved the naive assumption that city street trees explain all cooling; proven that satellite canopy is the primary driver of thermal relief.
     - *Projected Community Benefit:* Targeted shading and cool coatings can lower surface temperatures by up to 15°F in pedestrian transit zones, cutting summer energy burdens for low-income seniors.
     - *Recognized Limitation:* Landsat satellite passes capture daytime thermal radiometry; ongoing ground-level microclimate sensing is needed to measure humidity and human comfort.
@@ -295,7 +295,7 @@
 
   #v(10pt)
 
-  #card(title: "Team Learning & Professional Development", badge: "Team Growth · 10 Pts", badge-color: rgb("#831843"), badge-text-color: rgb("#fbcfe8"), stroke-color: rgb("#f43f5e"))[
+  #card(title: "Team Learning & Professional Development", badge: "Team Growth", badge-color: rgb("#831843"), badge-text-color: rgb("#fbcfe8"), stroke-color: rgb("#f43f5e"))[
     #grid(
       columns: (1fr, 1fr),
       gutter: 8pt,
